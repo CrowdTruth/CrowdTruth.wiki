@@ -1,4 +1,4 @@
-## Collecting results from crowdsourcing platforms
+## Collecting results
 After you have ordered a job on one of the platforms, the CrowdTruth framework polls this server every 20 minutes during the daytime and hourly overnight. It automatically performs metrics on the data it receives from the server. This means that when you see information on your job or on the workers in either the jobs or workers tab, this already passed through the metrics provided by the CrowdTruth framework.
 
 ## Analyze job results and data
