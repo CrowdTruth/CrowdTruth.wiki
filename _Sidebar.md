@@ -7,6 +7,5 @@
   * [[Results]]
 * **Inner workings**
   * [[Datamodel]]
-  * [[Provenance]]
   * [[API]]
   * [[Extensions]]
