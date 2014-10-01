@@ -1,11 +1,13 @@
 ### Navigation
 
 * **[[Home]]**
-* **User Guide**
+* **Using CrowdTruth**
   * [[Media]]
   * [[Jobs]]
   * [[Results]]
-* **Inner workings**
+* **Extending CrowdTruth**
   * [[Datamodel]]
-  * [[API]]
-  * [[Extensions]]
+  * [[Online Sources]]
+  * [[Templates]]
+  * [[Platforms]]
+  * [[APIs]]
