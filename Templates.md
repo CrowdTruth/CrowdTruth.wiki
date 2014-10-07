@@ -6,6 +6,22 @@ One part of our framework is that users can create and upload their own template
 
 Right now, we’re in the first stage. In this document, we’ll describe how to create templates for the two platforms that are included in the standard version of our framework; CrowdFlower and Amazon Mechanical Turk.
 
+Currently, the following templates are provided in the platform:
+* **Texts**
+  * [[Medical Factors]]
+  * [[Medical Relation Extraction]]
+  * [[Medical Relation Direction]]
+  * [[Medical Relation Extraction and Direction]]
+  * [[News Events]]
+  * [[Question Answer Justification]]
+  * [[Passage Alignment]]
+* **Images**
+  * [[Flower Annotations]]
+  * [[Flower Extraction]]
+* **Videos**
+  * [[Event Extraction]]
+
+
 ## Current implementation
 
 ### CrowdFlower
