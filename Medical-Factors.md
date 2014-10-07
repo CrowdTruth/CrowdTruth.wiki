@@ -9,7 +9,7 @@ The crowd answers are stored in a vector, which captures each selection of the c
 ## Possible adaptations of this template
 This template could be executed in two versions, (1) with one pre-selected Factor, or (2) with two pre-selected Factors. This template has been used as a basis for the Passage Alignment template, in the Question Answering domain.
 
-## Template Screenshot
+## Screenshot
 <p align="center">
 <img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/FactSpan/FactSpan1.png' />
 <img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/FactSpan/FactSpan2.png' />
