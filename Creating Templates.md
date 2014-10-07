@@ -1,13 +1,13 @@
 One part of our framework is that users can create and upload their own templates for questions. There will probably be three stages in the implementation of this:
 
 1. Upload templates specifically for each platform
-1. Create and edit a JSON template online, which will be transformed to the platformspecific format
+1. Create and edit a JSON template online, which will be transformed to the platform specific format
 1. An online template builder
 
 Right now, we’re in the first stage. In this document, we’ll describe how to create templates for the two platforms that are included in the standard version of our framework; CrowdFlower and Amazon Mechanical Turk.
 
 Currently, the following templates are provided in the platform:
-* **Texts**
+* **Templates for Texts**
   * [[Medical Factors]]
   * [[Medical Relation Extraction]]
   * [[Medical Relation Direction]]
@@ -15,12 +15,13 @@ Currently, the following templates are provided in the platform:
   * [[News Events]]
   * [[Question Answer Justification]]
   * [[Passage Alignment]]
-* **Images**
+* **Templates for Images**
   * [[Flower Annotations]]
   * [[Flower Extraction]]
-* **Videos**
+* **Templates for Videos**
   * [[Event Extraction]]
 
+Useful tips and tricks for creating templates can be found in our [[Code Snippets]].
 
 ## Current implementation
 
