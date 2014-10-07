@@ -5,9 +5,23 @@
   * [[Media]]
   * [[Jobs]]
   * [[Results]]
+  * [[Templates]]
+    * [[Code Snippets]]
+    * **Templates for Texts**
+      * [[Medical Factors]]
+      * [[Medical Relation Extraction]]
+      * [[Medical Relation Direction]]
+      * [[Medical Relation Extraction and Direction]]
+      * [[News Events]]
+      * [[Question Answer Justification]]
+      * [[Passage Alignment]]
+    * **Templates for Images**
+      * [[Flower Annotations]]
+      * [[Flower Extraction]]
+    * **Templates for Video's**
+      * [[Event Extraction]]
 * **Extending CrowdTruth**
   * [[Datamodel]]
   * [[Online Sources]]
-  * [[Templates]]
   * [[Platforms]]
   * [[APIs]]
