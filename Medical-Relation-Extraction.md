@@ -4,7 +4,7 @@ In this template the goal is to provide the set of relations that are expressed 
 The workers are given a medical sentence with two highlighted terms (factors) in it. They are asked to select all relations (out of 11 possible) that are expressed in the sentence between the two factors. If there is no relation expressed in this sentence between the two factors they need to choose NONE. If there is a relation, but it is not on the list of 11 possible relations, they need to choose OTHER. In both cases, provide an explanation text as a verification step. The workers highlight in the sentence the exact words that express the selected relations. For this task multiple answers are allowed.
 
 ## Result vector
-The crowd answers are stored in a vector, which captures each selection of the crowd as following: [R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, NONE, OTHER, Answer-Validation-NONE, Answer-Validation-OTHER]
+The crowd answers are stored in a vector, which captures each selection of the crowd as following: `[R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, NONE, OTHER, Answer-Validation-NONE, Answer-Validation-OTHER]`
 
 ## Possible adaptations of this template
 This template could be executed in three versions, (1) with verification question, (2) without verification questions and (3) with gold sentences.
