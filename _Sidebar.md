@@ -5,7 +5,8 @@
   * [[Media]]
   * [[Jobs]]
   * [[Results]]
-* [[Templates]]
+* **Templates**
+  * [[Creating Templates]]
   * [[Code Snippets]]
   * **Templates for Texts**
     * [[Medical Factors]]
