@@ -4,7 +4,7 @@ In this template the goal is to correct the span of the machine-selected medical
 The workers are given a medical sentence with two highlighted terms (factors) in it. For each factor they are asked to determine whether it is complete. If the worker considers the factor not complete, then they highlight words in the sentence that complete the factor. If worker considers the factor complete, then they confirm the highlighted terms and provide an explanation text as a verification step. For this task multiple answers are allowed.
 
 ## Result vector
-The crowd answers are stored in a vector, which captures each selection of the crowd as following, [3-words-left-of-factor, 2-words-left-of-factor, 1-words-left-of-factor, factor, 1-words-right-of-factor, 2-words-right-of-factor, 3-words-right-of-factor, OTHER, Answer-Validation]
+The crowd answers are stored in a vector, which captures each selection of the crowd as following: `[3-words-left-of-factor, 2-words-left-of-factor, 1-words-left-of-factor, factor, 1-words-right-of-factor, 2-words-right-of-factor, 3-words-right-of-factor, OTHER, Answer-Validation]`
 
 ## Possible adaptations of this template
 This template could be executed in two versions, (1) with one pre-selected Factor, or (2) with two pre-selected Factors. This template has been used as a basis for the Passage Alignment template, in the Question Answering domain.
