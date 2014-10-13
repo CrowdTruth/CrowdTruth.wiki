@@ -21,6 +21,7 @@
     * [[Flower Extraction]]
   * **Templates for Video's**
     * [[Event Extraction]]
+    * [[Event Extraction in Description]]
 * **Extending CrowdTruth**
   * [[Datamodel]]
   * [[Online Sources]]
