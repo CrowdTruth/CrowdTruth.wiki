@@ -9,6 +9,7 @@ The crowd answers are stored in a vector which captures each selection of the cr
 ## Possible adaptations of this template
 This template could be executed in 3 versions: (1) ask only for event annotations or one event role filler at a time, (2) extra question for identifying which events/role fillers were depicted and which associated, (3) cluster the annotations in events, periods, participants and locations.
 
+## Screenshots
 <p align="center">
 <img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/Videos/VideoContent/videoContent1.png' />
 <img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/Videos/VideoContent/videoContent2.png' />
