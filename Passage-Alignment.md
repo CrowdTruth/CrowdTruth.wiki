@@ -9,6 +9,10 @@ The crowd answers are stored in a vector, which captures each matched pair and i
 ## Possible adaptations of this template
 Identical terms could be matched on forehand.
 
+## Screenshot
 <p align="center">
 <img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/QA/image01.png' />
 </p>
+
+## Screencast
+[![Screencast](http://img.youtube.com/vi/gj_TDp_SbdA/0.jpg)](http://www.youtube.com/watch?v=gj_TDp_SbdA)
