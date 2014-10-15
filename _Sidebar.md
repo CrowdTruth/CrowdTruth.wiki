@@ -17,8 +17,7 @@
     * [[Question Answer Justification]]
     * [[Passage Alignment]]
   * **Templates for Images**
-    * [[Flower Annotations]]
-    * [[Flower Extraction]]
+    * [[Flower Identification]]
   * **Templates for Video's**
     * [[Event Extraction]]
     * [[Event Extraction in Description]]
