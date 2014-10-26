@@ -13,9 +13,9 @@ At each job there are two buttons: _load_ and _save_ template (remember: you can
 * _save_: you can save the template that is at your current job in our system. For example, if you fixed a bug, or did a modification to the original template. Below we present the form appearing when you click the save button:
 
 <p align="center">
-<img src="" />
+<img src="https://github.com/CrowdTruth/CrowdTruth/blob/dev/public/images/jobsbeta_savetemplate.png" />
 </p>
 
-If the template is named _MyTem_, and you modified the template on the platform, you should refresh the job and save a template. Here you might choose what name you want to use: you can choose a new name, probably containing the name of the base template plus the modification., for example _MyTemModified_. If you just fixed a bug, then you might want to use the current template type _MyTem_. In this case the template is overwritten and has a newer version.
+If the template is named _MyTem_, and you modified the template on the platform, you should save the changes (remember to refresh the job firstly!). Here you might choose what name you want to use: you can choose a new name, probably containing the name of the base template plus the modification., for example _MyTemModified_. If you just fixed a bug, then you might want to use the current template type _MyTem_. In this case the template is overwritten and has a newer version.
 
-The check-box allows you to choose if the current job should be assigned the newly created template or shoul keep its current one.
+The check-box allows you to choose if the current job should be assigned the newly created template or should keep its current one.
