@@ -4,6 +4,7 @@
 * **Using CrowdTruth**
   * [[Media]]
   * [[Jobs]]
+  * [[Jobs_beta]]
   * [[Results]]
 * **Templates**
   * [[Creating Templates]]
