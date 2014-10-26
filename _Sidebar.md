@@ -5,6 +5,7 @@
   * [[Media]]
   * [[Creating a batch and job]]
   * [[Jobs_beta]]
+  * [[Managing templates]]
   * [[Results]]
 * **Templates**
   * [[Creating Templates]]
