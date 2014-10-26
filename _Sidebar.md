@@ -3,7 +3,7 @@
 * **[[Home]]**
 * **Using CrowdTruth**
   * [[Media]]
-  * [[Jobs]]
+  * [[Creating a batch/job]]
   * [[Jobs_beta]]
   * [[Results]]
 * **Templates**
