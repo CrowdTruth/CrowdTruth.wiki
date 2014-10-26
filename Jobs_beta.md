@@ -9,18 +9,18 @@ Both ways of job creation in the User Interface are similar, the difference is t
 The process of creating a job is as follows:
 Firstly, you select a batch:
 <p align="center">
-<img src="" />
+<img src="https://github.com/CrowdTruth/CrowdTruth/blob/dev/public/images/jobsbeta_selectbatch.png" />
 </p>
 
 Afterwards, you need to give a title which describes the job and you can also describe the job details as a short sentence. The title will be visible on the platform as _\<title\>[[\<template_type\>_. You can edit the part representing the title on a platform.
 
-Moreover, will see available templates. Each template has its format type (_text_, _image_, _video_). You see only templates matching the format of the selected batch. If you do not want to choose a template (you want to do it later or you will prepare your own template on the platform) you can select _NONE_. The picture below presents the form.
+Moreover, will see available templates. Each template has its format type (_text_, _image_, _video_). You see only templates matching the format of the selected batch. If you do not want to choose a template (you want to do it later or you will prepare your own template on the platform) you can select _NONE_. The picture below presents the form:
 
 <p align="center">
-<img src="" />
+<img src="https://github.com/CrowdTruth/CrowdTruth/blob/dev/public/images/jobsbeta_jobdetails.png" />
 </p>
 
-Finally, you click submit. It prepares the job in our database and sends a request to create the job on the platform. When successful, the job is created on the platform and the job is updated automatically on the platform, so it contains all the details of the newly created job.
+Finally, you click _Create job_. It prepares the job in our database and sends a request to create the job on the platform. When successful, the job is created on the platform and the job is updated automatically on the platform, so it contains all the details of the newly created job.
 
 ## Managing the job
 At the beginning the job is in _unordered_ state.
@@ -28,10 +28,10 @@ Buttons at each job allow you to manage the job. Buttons appear when you hover a
 
 _duplicate_, _refresh_, _visit job_, _order_, 
 
-_save template_, _load_template_, _delete_ (templates are described in the Managing templates section)
+_save template_, _load template_, _delete_ (templates are described in the [[Managing templates]] section)
 
 <p align="center">
-<img src="" />
+<img src="https://github.com/CrowdTruth/CrowdTruth/blob/dev/public/images/jobsbeta_buttons.png" />
 </p>
 
 
