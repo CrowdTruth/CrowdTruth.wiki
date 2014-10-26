@@ -1,0 +1,2 @@
+To create a job you need to know which batch you would like to use. Creating a job consists of choosing a batch and a question template.
+
