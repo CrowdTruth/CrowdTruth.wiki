@@ -5,10 +5,10 @@
   * [[Media]]
   * [[Creating a batch and job]]
   * [[Jobs_beta]]
-  * [[Managing templates]]
   * [[Results]]
 * **Templates**
   * [[Creating Templates]]
+  * [[Managing Templates]]
   * [[Code Snippets]]
   * **Templates for Texts**
     * [[Medical Factors]]
