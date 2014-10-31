@@ -76,6 +76,17 @@ require(['jquery-noconflict'], function(jQuery) {
 });
 ```
 
+# Worker's useragent
+In order to gather data on the browser of the worker, the following code must be used:
+```html
+<input id="browser" name="browser" type="hidden" value="" />
+```
+
+```js
+$('#browser').val(navigator.userAgent);
+```
+
+
 # Clear instructions
 In order to make the instructions for each question on templates for CrowdFlower stand out more, they can be colored red. 
 
