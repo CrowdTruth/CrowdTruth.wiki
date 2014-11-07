@@ -62,7 +62,7 @@ JavaScript:
 ```JS
 require(['jquery-noconflict'], function(jQuery) {
   
-  Window.implement(', function(el, nc){
+  Window.implement('$', function(el, nc){
     return document.id(el, nc, this.document);
   });
   var $ = window.jQuery;
