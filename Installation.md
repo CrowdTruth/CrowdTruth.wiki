@@ -24,7 +24,7 @@ In order to create a new instance of the framework (for development, or for your
 
 ### 3. CrowdTruth
 1. Download the latest stable version of [CrowdTruth](https://github.com/CrowdTruth/CrowdTruth/releases/latest)
-*. Put the source code of CrowdTruth in your `/www/` folder
+* Put the source code of CrowdTruth in your `/www/` folder
 
 ### 4. Run Composer
 1. Run `composer update` from your CrowdTruth installation directory
