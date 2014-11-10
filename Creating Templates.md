@@ -16,8 +16,7 @@ Currently, the following templates are provided in the platform:
   * [[Question Answer Justification]]
   * [[Passage Alignment]]
 * **Templates for Images**
-  * [[Flower Annotations]]
-  * [[Flower Extraction]]
+  * [[Flower Identification]]
 * **Templates for Videos**
   * [[Event Extraction]]
 
