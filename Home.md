@@ -1,5 +1,3 @@
-# Welcome to the CrowdTruth wiki
-
 The [CrowdTruth Framework](http://crowdtruth.org) implements an approach to machine-human computing for collecting annotation data on text, images, sounds and videos. The approach is focussed specifically on collecting gold standard data for training and evaluation of cognitive computing systems. The original framework was inspired by the [IBM Watson project](http://www.research.ibm.com/labs/watson/) for providing improved (multi-perspective) gold standard (medical) text annotation data for the training and evaluation of various IBM Watson components, such as Medical Relation Extraction, Medical Factor Extraction and Question-Answer passage alignment.
 
 <p align='center'>
