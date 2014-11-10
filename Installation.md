@@ -20,7 +20,7 @@ In order to create a new instance of the framework (for development, or for your
 * Restart Apache.
 
 ### 2. Composer
-1. Download and install Composer from [GetComposer.org](https://getcomposer.org)
+1. Download and install [Composer](https://getcomposer.org)
 
 ### 3. CrowdTruth
 1. Download the latest stable version of [CrowdTruth](https://github.com/CrowdTruth/CrowdTruth/releases/latest)
