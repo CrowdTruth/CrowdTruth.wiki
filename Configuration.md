@@ -9,6 +9,53 @@ In order to restrict the registration of new users, an invitation code can be se
 'demoInvitationCode' => ''
 ```
 
-
 # Database Configuration
 In the `/app/config/database.dontrename.copy.php` file the configuration of the database location can be set. Change the filename to `database.php` and set the mongoDB username and password.
+
+# Adding Software Components
+By default, the CrowdTruth platform does not contain any software agents or software components. These currently need to be added manually. You can do this by adding the following documents to your Mongo database.
+
+Add to the `softwareagents` collection:
+```JSON
+{
+    "_id" : "batchcreator",
+    "label" : "This component is used for creating batches with units etc.",
+    "updated_at" : ISODate("2014-05-22T18:01:25.054Z"),
+    "created_at" : ISODate("2014-05-22T18:01:25.054Z")
+}
+{
+    "_id" : "fileuploader",
+    "label" : "This component is used for storing files as documents within MongoDB",
+    "updated_at" : ISODate("2014-05-28T09:43:25.432Z"),
+    "created_at" : ISODate("2014-05-28T09:43:25.432Z")
+}
+```
+
+Add to the `softwarecomponents` collection:
+```JSON
+{
+    "_id" : "textsentencepreprocessor",
+    "label" : "This component is used for storing files as documents within MongoDB",
+    "domains" : [],
+    "updated_at" : ISODate("2014-09-02T11:17:57.140Z"),
+    "created_at" : ISODate("2014-09-02T11:17:57.140Z")
+}
+{
+    "_id" : "fileuploader",
+    "created_at" : ISODate("2014-05-28T09:43:25.432Z"),
+    "domains" : {
+        "domain_type_opendomain" : {
+            "name" : "Open Domain",
+            "file_formats" : [ 
+                "file_format_text"
+            ],
+            "document_types" : [ 
+                "Terms", 
+                "Passages"
+            ]
+        }
+    },
+    "label" : "This component is used for storing files as documents within MongoDB",
+    "updated_at" : ISODate("2014-09-02T11:18:13.037Z")
+}
+```
