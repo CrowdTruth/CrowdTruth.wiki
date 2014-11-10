@@ -1,10 +1,13 @@
 ### Navigation
 
 * **[[Home]]**
+* **Setting up**
+  * [[Installation]]
+  * [[Configuration]]
 * **Using CrowdTruth**
   * [[Media]]
-  * [[Creating a batch and job]]
-  * [[Jobs_beta]]
+  * [[Jobs]]
+  * [[Jobs (beta)]]
   * [[Results]]
 * **Templates**
   * [[Creating Templates]]
