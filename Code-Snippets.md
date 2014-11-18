@@ -48,12 +48,38 @@ CSS:
 
 .term .term .term .term { padding: 0px 0px 1px 0px; margin:-1px;}
 
-.rel0term { background-color: #8dd3c7; border: 1px solid #4d9387; }
-.rel1term { background-color: #ffffb3; border: 1px solid #bfbf73; }
-.rel2term { background-color: #bebada; border: 1px solid #7e7a9a; }
-.rel3term { background-color: #fb8072; border: 1px solid #bb4032; }
+.rel0term { background-color: #8dd3c7; border: 1px solid #4D9387; }
+.rel1term { background-color: #ffffb3; border: 1px solid #BFBF73; }
+.rel2term { background-color: #bebada; border: 1px solid #7E7A9A; }
+.rel3term { background-color: #fb8072; border: 1px solid #BB4032; }
 .rel4term { background-color: #80b1d3; border: 1px solid #407193; }
-.rel5term { background-color: #fdb462; border: 1px solid #bd7422; }
+.rel5term { background-color: #fdb462; border: 1px solid #BD7422; }
+.rel6term { background-color: #b3de69; border: 1px solid #739E29; }
+.rel7term { background-color: #fccde5; border: 1px solid #BC8DA5; }
+.rel8term { background-color: #d9d9d9; border: 1px solid #999999; }
+.rel9term { background-color: #bc80bd; border: 1px solid #7C407D; }
+
+.rel10term { background-color: #ccebc5; border: 1px solid #8CAB85; }
+.rel11term { background-color: #ffed6f; border: 1px solid #BFAD2F; }
+.rel12term { background-color: #a6cee3; border: 1px solid #668EA3; }
+.rel13term { background-color: #7fc8b4; border: 1px solid #3F8874; }
+.rel14term { background-color: #b2df8a; border: 1px solid #729F4A; }
+.rel15term { background-color: #b3a06c; border: 1px solid #73602C; }
+.rel16term { background-color: #fb9a99; border: 1px solid #BB5A59; }
+.rel17term { background-color: #e39adc; border: 1px solid #A35A9C; }
+.rel18term { background-color: #fdbf6f; border: 1px solid #BD7F2F; }
+.rel19term { background-color: #df7f80; border: 1px solid #9F3F40; }
+
+.rel20term { background-color: #cab2d6; border: 1px solid #8A7296; }
+.rel21term { background-color: #aa8d9a; border: 1px solid #6A4D5A; }
+.rel22term { background-color: #ffff99; border: 1px solid #BFBF59; }
+.rel23term { background-color: #b1a9b8; border: 1px solid #716978; }
+.rel24term { background-color: #fbb4ae; border: 1px solid #BB746E; }
+.rel25term { background-color: #b3cde3; border: 1px solid #738DA3; }
+.rel26term { background-color: #ccebc5; border: 1px solid #8CAB85; }
+.rel27term { background-color: #decbe4; border: 1px solid #9E8BA4; }
+.rel28term { background-color: #fed9a6; border: 1px solid #BE9966; }
+.rel29term { background-color: #ffffcc; border: 1px solid #BFBF8C; }
 ```
 
 # Highlight selected option
