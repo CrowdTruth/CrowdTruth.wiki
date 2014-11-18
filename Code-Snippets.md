@@ -99,3 +99,14 @@ CSS:
 ```css
 .instructions { color: #e32636; }
 ```
+
+# Give units a number
+When having multiple units in a task, the order the worker sees these units in a task is not guaranteed. Because of this, an order number should be added after creation of the elements. This can be achieved with the following Javascript code. It will improve the overview of the units in the task for the worker.
+
+```JS
+$('.element_name').each(function( index ) {
+  $(this).parents('.cml_field').find('.legend').text(function(i, v) {
+    return parseInt(index + 1) + '. ' + v;
+  });
+});
+```
