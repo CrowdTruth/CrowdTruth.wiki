@@ -136,3 +136,12 @@ $('.element_name').each(function( index ) {
   });
 });
 ```
+
+# Dynamic field creation
+In CrowdFlower, all input fields must be created in advance. In order to simplify this, these elements can be created with a for loop. This example will create 30 hidden input fields with names `field0` to `field29`. Note that this does not work with `<cml:hidden>` elements. Because of this, the names are not made unit specific by the CML parser and will conflict when having more than one unit per task.
+
+```HTML
+{% for i in (0..29) %}
+  <input type='hidden' name='field{{ i }}' id='field{{ i }}' />
+{% endfor %}
+```
