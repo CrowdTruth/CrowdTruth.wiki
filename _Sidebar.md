@@ -10,7 +10,7 @@
   * [[Jobs (beta)]]
   * [[Results]]
 * **Templates**
-  * [[Creating Templates]]
+  * [Creating Templates](templates)
   * [[Managing Templates]]
   * [[Code Snippets]]
   * **Templates for Texts**
