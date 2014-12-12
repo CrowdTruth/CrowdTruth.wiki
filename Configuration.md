@@ -26,7 +26,7 @@ In the `/app/config/database.dontrename.copy.php` file the configuration of the 
 # Adding Software Components
 In order for the platform to use the platform-specific software components (e.g. file uploader, media pre-processing, media search), these components need to be registered in the platform. By default, the CrowdTruth platform does not contain any software agents or software components. These currently need to be added manually.
 
-To add all `softwareagents` to the database, run this command from your installation folder:
+To add all software agents to the database, run this command from your installation folder:
 ```bash
 run php artisan db:seed --class=SoftwareComponentSeeder
 ```
