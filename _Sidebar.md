@@ -4,6 +4,7 @@
 * **Setting up**
   * [[Installation]]
   * [[Configuration]]
+  * [[Getting Started]]
 * **Using CrowdTruth**
   * [[Media]]
   * [[Jobs]]
