@@ -38,6 +38,7 @@ libraries of CrowdTruth now for you.
 
 ### Step 5. Install MongoDB
 1. Download and Install [MongoDB](http://www.mongodb.org/downloads)
+* (Optional): A useful tool for inspecting and exploring your MongoDB instance is [Robomongo](http://robomongo.org/). 
 * Start MongoDB
   * On Windows, open a command prompt and browse to `C:\Program Files\MongoDB 2.6 Standard\bin`. Create a directory for your database: `mkdir c:\data`. Start the mongod service using that data directory with: `mongod.exe --dbpath c:\data`. If you close the window MongoDB will stop.
 
