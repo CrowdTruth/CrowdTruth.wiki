@@ -19,12 +19,12 @@ In the `/app/config/database.dontrename.copy.php` file the configuration of the 
 		    'port'     => 27017,
 		    'username' => USER,
 		    'password' => PASSWORD,
-		    'database' => 'CrowdTruth_Stable'
+		    'database' => DATABASE
 		),
 ```
 
 # Adding Software Components
-By default, the CrowdTruth platform does not contain any software agents or software components. These currently need to be added manually. You can do this by adding the following documents to your Mongo database.
+In order for the platform to use the software components, these components need to be registered in the platform. By default, the CrowdTruth platform does not contain any software agents or software components. These currently need to be added manually. You can do this by adding the following documents to your Mongo database.
 
 Add to the `softwareagents` collection:
 ```JSON
