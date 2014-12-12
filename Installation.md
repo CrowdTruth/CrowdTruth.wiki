@@ -52,5 +52,5 @@ libraries of CrowdTruth now for you.
 * Add the following line to your `php.ini` configuration file: `extension=php_mongo.dll`
 * Restart your webserver
 
-### Step 7. Configure CrowdTruth
-- Change the [[configuration]] of your CrowdTruth instance.
+# Configuration
+After installation, please continue with the [[configuration]] of your CrowdTruth instance. After that you can follow the guide to [get started](Getting-Started).
