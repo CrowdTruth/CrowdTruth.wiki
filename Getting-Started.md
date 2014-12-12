@@ -16,8 +16,8 @@ After you have installed CrowdTruth, it will not contain any data. You can uploa
 
 ### Online Sources
 1. Select an online source from the existing sources to download data from.
-  1. For the Netherlands Institute of Sound and Vision, select the number of videos you want to download data for.
-  2. For the Rijksmuseum ImageGetter, on the following page choose the domain of the images, the type of the images, the number of images to be downloaded and a keyphrase to search for.
+  1. For the [Netherlands Institute of Sound and Vision](http://www.openbeelden.nl/api/), select the number of videos you want to download data for.
+  2. For the [Rijksmuseum ImageGetter](https://www.rijksmuseum.nl/en/api), on the following page choose the domain of the images, the type of the images, the number of images to be downloaded and a keyphrase to search for.
 2. Please visit the [[Online-Sources]] documentation if you want to add more online sources.
 
 # Pre-process Media
