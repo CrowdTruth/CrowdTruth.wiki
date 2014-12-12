@@ -1,7 +1,7 @@
 The Crowdtruth framework is a web application, which runs on a web server with a MongoDB database. It connects to other services (CrowdFlower and Amazon Mechanical Turk) via their application program interface (API). Crowdtruth has been developed using the Laravel PHP framework (PHP based) and a wide range of tools:
 
 <p align='center'>
-<img src='http://crowdtruth.org/images/laravel.jpg' height='80' /> <img src='http://crowdtruth.org/images/php.png' height='60' /> <img src='http://crowdtruth.org/images/mongodb.jpeg' height='60' /> <img src='http://crowdtruth.org/images/jquery.png' height='60' /> <img src='http://crowdtruth.org/images/bootstrap.png' height='60' /></p>
+<img src='http://crowdtruth.org/images/laravel.jpg' height='80' /> <img src='http://crowdtruth.org/images/php.png' height='60' /> <img src='http://crowdtruth.org/images/mongodb.jpeg' height='60' /> <img src='http://crowdtruth.org/images/jquery.png' height='60' /> <img src='http://crowdtruth.org/images/bootstrap.png' height='60' />  <img src='http://crowdtruth.org/images/python.png' height='60' /></p>
 
 In the following installation guide, we will walk you through the installation of the following items:
 * A PHP enabled web server
@@ -12,15 +12,19 @@ In the following installation guide, we will walk you through the installation o
 
 # Installation guidelines
 ### Step 1. Install a Webserver
-1. Download and install a webserver
-  * For instance Apache, or try WAMP to get a webserver running quickly on Windows.
-* Make sure rewrite_module and virtual hosts are enabled
-  * For Apache on windows, edit `/bin/apache/apache*/conf/httpd.conf` and remove # from the beginning of the lines
+1. Download and install a webserver. 
+For instance Apache, or try WAMP to get a webserver running quickly on Windows.
+2. Make sure rewrite_module and virtual hosts are enabled
+For Apache on windows, edit `/bin/apache/apache*/conf/httpd.conf` and remove # from the beginning of the lines
 `LoadModule rewrite_module modules/mod_rewrite.so` and `Include conf/extra/httpd-vhosts.conf`
-* Create a virtual host for your application
-  * For Apache on Windows, edit `/bin/apache/apache*/conf/extra/httpd-vhosts.conf` and include the code in Appendix A.
-  * On Windows, edit your hosts file at `C:\Windows\System32\drivers\etc\hosts` to include: `127.0.0.1   	crowdtruth`. This tells your computer that when connections made to http://crowdtruth should be resolved to IP 127.0.0.1 (localhost).
-* Restart Apache.
+3. Create a virtual host for your application
+For Apache on Windows, edit `/bin/apache/apache*/conf/extra/httpd-vhosts.conf` and include the following code `<VirtualHost *:80>
+	DocumentRoot "C:/<installation_folder>/www/crowdtruth/public"
+	ServerName crowdtruth
+	ServerAlias crowdtruth
+    </VirtualHost>`
+4. On Windows, edit your hosts file at `C:\Windows\System32\drivers\etc\hosts` to include: `127.0.0.1   	crowdtruth`. This tells your computer that when connections made to http://crowdtruth should be resolved to IP 127.0.0.1 (localhost).
+5. Restart Apache
 
 ### Step 2. Install Composer
 Composer is a tool for dependency management in PHP. It will install the dependent
@@ -50,12 +54,3 @@ libraries of CrowdTruth now for you.
 
 ### Step 7. Configure CrowdTruth
 - Change the [[configuration]] of your CrowdTruth instance.
-
-### Appendix A. Virtual Host Configuration 
-```xml
-<VirtualHost *:80>
-	DocumentRoot "C:/<installation_folder>/www/crowdtruth/public"
-	ServerName crowdtruth
-	ServerAlias crowdtruth
-</VirtualHost>
-```
