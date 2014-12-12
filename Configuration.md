@@ -1,4 +1,4 @@
-The CrowdTruth platform has several configuration options
+The CrowdTruth platform has several configuration options. This will allow you to setup the platform before [getting started](Getting-Started).
 
 # CrowdTruth Configuration
 The CrowdTruth configuration file is located at `/app/config/config.php`. By default, the configuration contains the template directory location, the csv directory location and the selected crowdsourcing platforms.
@@ -77,3 +77,6 @@ Next, add the following document to the `softwarecomponents` collection:
     "updated_at" : ISODate("2014-09-02T11:18:13.037Z")
 }
 ```
+
+# Getting Started
+Now that you are done configuring CrowdTruth, continue with the guide for [getting started](Getting-Started).
