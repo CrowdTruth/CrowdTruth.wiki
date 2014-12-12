@@ -48,7 +48,7 @@ libraries of CrowdTruth now for you.
 * Restart your webserver
 
 ### Step 7. Configure CrowdTruth
-1. Change the [[configuration]] of your CrowdTruth instance.
+- Change the [[configuration]] of your CrowdTruth instance.
 
 ### Appendix A. Virtual Host Configuration 
 ```xml
