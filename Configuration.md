@@ -26,9 +26,14 @@ In the `/app/config/database.dontrename.copy.php` file the configuration of the 
 # Adding Software Components
 In order for the platform to use the platform-specific software components (e.g. file uploader, media pre-processing, media search), these components need to be registered in the platform. By default, the CrowdTruth platform does not contain any software agents or software components. These currently need to be added manually. You can do this by adding the following documents to your Mongo database.
 
-Add to the `softwareagents` collection:
+To add all `softwareagents` at once, run this command:
+```bash
+run php artisan db:seed --class=SoftwareComponentSeeder
+```
+
+To add to the `softwareagents` individually:
 ```JSON
-{
+{e i
     "_id" : "batchcreator",
     "label" : "This component is used for creating batches with units etc.",
     "updated_at" : ISODate("2014-05-22T18:01:25.054Z"),
