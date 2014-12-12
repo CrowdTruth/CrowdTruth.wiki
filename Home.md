@@ -1,3 +1,6 @@
+# Using CrowdTruth
+Start using CrowdTruth right now, completely free, and explore all its possiblities. Follow the [installation guide](https://github.com/CrowdTruth/CrowdTruth/wiki/installation) to get started or checkout our [crowdsourcing templates](https://github.com/CrowdTruth/CrowdTruth/wiki/Creating-Templates).
+
 The [CrowdTruth Framework](http://crowdtruth.org) implements an approach to machine-human computing for collecting annotation data on text, images, sounds and videos. The approach is focussed specifically on collecting gold standard data for training and evaluation of cognitive computing systems. The original framework was inspired by the [IBM Watson project](http://www.research.ibm.com/labs/watson/) for providing improved (multi-perspective) gold standard (medical) text annotation data for the training and evaluation of various IBM Watson components, such as Medical Relation Extraction, Medical Factor Extraction and Question-Answer passage alignment.
 
 <p align='center'>
@@ -12,6 +15,3 @@ The CrowdTruth framework supports the composition of CrowdTruth gathering workï¬
 3. Applying disagreement analytics on the results
 
 These steps are realised in an automatic end-to-end workï¬‚ow, that can support a continuous collection of high quality gold standard data with feedback loop to all steps of the process. Have a look at our <a title="Presentations" href="http://crowdtruth.org/presentations/" target="_blank">presentations</a> and <a title="Papers" href="http://crowdtruth.org/papers/" target="_blank">papers</a> for more details on the research.
-
-# Using CrowdTruth
-Start using CrowdTruth right now, completely free, and explore all its possiblities. Follow the [installation guide](https://github.com/CrowdTruth/CrowdTruth/wiki/installation) to get started or checkout our [crowdsourcing templates](https://github.com/CrowdTruth/CrowdTruth/wiki/Creating-Templates)
