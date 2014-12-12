@@ -20,8 +20,7 @@ After you have installed CrowdTruth, it will not contain any data. You can uploa
   2. For the Rijksmuseum ImageGetter, on the following page choose the domain of the images, the type of the images, the number of images to be downloaded and a keyphrase to search for.
 2. Please visit the [[Online-Sources]] documentation if you want to add more online sources.
 
+# Pre-process Media
+After you have uploaded your data, you will first need to preprocess it to add granularity. This allows you to use your data in CrowdTruth and give it a meaningful structure.
 
-# Processing Data
-
-
-1. b
+1. On the media page, select `Pre-process Media` under the `Actions` menu.
