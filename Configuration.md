@@ -10,7 +10,18 @@ In order to restrict the registration of new users, an invitation code can be se
 ```
 
 # Database Configuration
-In the `/app/config/database.dontrename.copy.php` file the configuration of the database location can be set. Change the filename to `database.php` and set the mongoDB username and password.
+In the `/app/config/database.dontrename.copy.php` file the configuration of the database location can be set. If you already set your mongoDB username and password, change the filename above to `database.php` with this information:
+
+```php
+'CrowdWatson' => array(
+		    'driver'   => 'mongodb',
+		    'host'     => 'crowdtruth.org',
+		    'port'     => 27017,
+		    'username' => USER,
+		    'password' => PASSWORD,
+		    'database' => 'CrowdTruth_Stable'
+		),
+```
 
 # Adding Software Components
 By default, the CrowdTruth platform does not contain any software agents or software components. These currently need to be added manually. You can do this by adding the following documents to your Mongo database.
