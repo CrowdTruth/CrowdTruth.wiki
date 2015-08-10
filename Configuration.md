@@ -28,7 +28,12 @@ In order for the platform to use the platform-specific software components (e.g.
 
 To add all software agents to the database, run this command from your installation folder:
 ```bash
-run php artisan db:seed --class=SoftwareComponentSeeder
+php artisan db:seed --class=SoftwareComponentSeeder
+```
+
+Furthermore, the following command needs to be ran to initialize the permissions:
+```bash
+php artisan db:seed --class=PermissionSeeder
 ```
 
 You can also add them by editing the database yourself, with the help of [Robomongo](http://robomongo.org/).
