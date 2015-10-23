@@ -22,6 +22,10 @@
     * [[News Events]]
     * [[Question Answer Justification]]
     * [[Passage Alignment]]
+    * [[Relevant News Snippets Identification]]
+    * [[Tweet Event Type Identification]]
+    * [[Sentiment Analysis]]
+    * [[Tweets Novelty Ranking]]
   * **Templates for Images**
     * [[Flower Identification]]
   * **Templates for Video's**
