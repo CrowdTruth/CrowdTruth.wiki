@@ -2,7 +2,9 @@ In this template the goal is to highlight in the given text snippet (sentence) a
 
 ## Annotation setting
 The crowd receives an English text snippet. The crowd is asked to carefully read the text snippet and highlight words or word phrases that describe an event or a time expression. The workers are allowed to highlight a maximum of 30 time/event expressions and to remove any selection that they do not consider anymore relevant. 
+
 An EVENT is something that happened, is happening, will happen or may happen.
+
 A TIME EXPRESSION is a word or a phrase which describes time (e.g. yesterday, 2001, at noon, from 15.00 p.m. to 16.00 p.m., every year, weekly, etc.)
 
 ## Result vector
