@@ -26,7 +26,7 @@
     * [[Tweet Event Type Identification]]
     * [[Sentiment Analysis]]
     * [[Tweets Novelty Ranking]]
-    * [[Event&Time Annotation in News]]
+    * [[Event&Time Mentions Annotation in News]]
   * **Templates for Images**
     * [[Flower Identification]]
   * **Templates for Video's**
