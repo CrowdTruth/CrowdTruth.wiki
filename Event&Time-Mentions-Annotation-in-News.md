@@ -17,7 +17,5 @@ This template could be executed in 2 versions: (1) with verification/explanation
 
 ## Screenshot
 <p align="center">
-<img src='' />
-<img src='' />
-<img src='' />
+<img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/Events&TimeMentionsInNews/event&timeAnnotation.png' />
 </p>
