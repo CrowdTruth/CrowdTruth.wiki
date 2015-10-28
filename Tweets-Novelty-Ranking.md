@@ -2,8 +2,8 @@ The goal of this template is to provide a ranked list of tweets based on how muc
 
 ## Input for the crowdsourcing task:
 * a summary of the tweets:
-** for the first day of the event - the first tweet that was published
-** for the rest of the days - top scored tweets (based on their novelty score) of the previous day
+  * for the first day of the event - the first tweet that was published
+  * for the rest of the days - top scored tweets (based on their novelty score) of the previous day
 * a pair of two tweets of the same day and referring to the given event
 
 ## Annotation setting
