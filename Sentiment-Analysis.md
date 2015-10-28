@@ -14,7 +14,6 @@ The result of each worker on a text snippet/sentence/tweet is represented as fol
 
 ## Screenshot
 <p align="center">
-<img src='' />
-<img src='' />
-<img src='' />
+<img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/Sentiment Analysis/sentimentAnalysisInstructions.png' />
+<img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/Sentiment Analysis/sentimentAnalysis.png' />
 </p>
