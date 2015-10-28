@@ -33,7 +33,6 @@ This template could be executed in 2 versions: (1) with gold questions, (2) with
 
 ## Screenshot
 <p align="center">
-<img src='' />
-<img src='' />
-<img src='' />
+<img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/TweetsNoveltyRanking/noveltyRankingInstructions.png' />
+<img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/TweetsNoveltyRanking/noveltyRankingSample.png' />
 </p>
