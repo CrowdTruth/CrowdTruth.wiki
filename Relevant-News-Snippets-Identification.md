@@ -10,7 +10,6 @@ The result of each worker on a unit (text + up to 5 snippets) is represented as 
 
 ## Screenshot
 <p align="center">
-<img src='' />
-<img src='' />
-<img src='' />
+<img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/RelevantTextSnippets/relevantTextSnippets1.png' />
+<img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/RelevantTextSnippets/relevantTextSnippets2.png' />
 </p>
