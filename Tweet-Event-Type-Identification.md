@@ -25,7 +25,6 @@ This template could be executed in other versions as well: (1) with a different 
 
 ## Screenshot
 <p align="center">
-<img src='' />
-<img src='' />
-<img src='' />
+<img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/RelevantTweets/relevantTweetsInstructions.png' />
+<img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/RelevantTweets/eventIdentification.png' />
 </p>
