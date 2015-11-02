@@ -29,6 +29,8 @@
     * [[Event&Time Mentions Annotation in News]]
   * **Templates for Images**
     * [[Flower Identification]]
+  * **Templates for Sounds**
+    * [[Sound Interpretation]]
   * **Templates for Video's**
     * [[Event Extraction]]
     * [[Event Extraction in Description]]
