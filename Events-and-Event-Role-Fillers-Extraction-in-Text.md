@@ -10,6 +10,9 @@ The crowd answers are stored in a vector which captures each selection of the cr
 This template could be executed in 3 versions: (1) ask only for event annotations or one event role filler at a time, (2) ask to confirm or reject machine annotations (named or common entities extracted by various NLP tools), (3) cluster the annotations in events, periods, participants and locations.
 
 ## Screenshot
+<p align="center">
+<img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/Events&RoleFillers/events&rolefillers_instr&template.png' />
+</p>
 
 ## Code
 ```html
