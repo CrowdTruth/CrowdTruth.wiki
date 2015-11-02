@@ -27,13 +27,13 @@
     * [[Sentiment Analysis]]
     * [[Tweets Novelty Ranking]]
     * [[Event&Time Mentions Annotation in News]]
+    * [[Events and Event Role Fillers Extraction in Text]]
   * **Templates for Images**
     * [[Flower Identification]]
   * **Templates for Sounds**
     * [[Sound Interpretation]]
   * **Templates for Video's**
     * [[Event Extraction]]
-    * [[Event Extraction in Description]]
 * **Extending CrowdTruth**
   * [[Datamodel]]
   * [[Online Sources]]
