@@ -30,7 +30,7 @@ This template could be executed in other versions as well: (1) with a different 
 </p>
 
 ## Code
-'''html
+```html
 <div class='eventextraction'>
 <p>Which of the following EVENTS can you identify in this TEXT:</p>
   <fieldset>
