@@ -15,6 +15,12 @@ Currently, the following templates are provided in the platform:
   * [[News Events]]
   * [[Question Answer Justification]]
   * [[Passage Alignment]]
+  * [[Relevant News Snippets Identification]]
+  * [[Tweet Event Type Identification]]
+  * [[Sentiment Analysis]]
+  * [[Tweets Novelty Ranking]]
+  * [[Event&Time Mentions Annotation in News]]
+  * [[Events and Event Role Fillers Extraction in Text]]
 * **Templates for Images**
   * [[Flower Identification]]
 * **Templates for Videos**
