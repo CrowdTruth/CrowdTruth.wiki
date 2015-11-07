@@ -34,7 +34,7 @@
     * [[Sound Interpretation]]
   * **Templates for Video's**
     * [[Event Extraction]]
-    * [[Open textfield happenings]]
+    * [[Event Extraction: Youtube]]
 * **Extending CrowdTruth**
   * [[Datamodel]]
   * [[Online Sources]]
