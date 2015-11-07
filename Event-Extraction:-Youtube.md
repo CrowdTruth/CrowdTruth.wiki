@@ -172,3 +172,181 @@ Since this template makes use of open textfield annotations, it can be used to e
 <cml:textarea class='feedback hidden' name='feedback' label='We appreciate your feedback on this task, e.g. was it clear, easy, how can we improve it?' />
 
 ```
+
+```css
+.cml .cml_field .instructions {
+  color: #e32636;
+}
+
+.cml .cml_field .addedevents {
+  height: 25px;
+  resize: none;
+}
+
+.play_border {
+    margin:5px;
+    border: 2px solid rgba(0,0,0,0.7);
+    -webkit-border-radius: 100%;
+    -moz-border-radius: 100%;
+    border-radius: 100%;
+    width: 100px;
+    height: 100px;
+    -webkit-box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.5);
+    -moz-box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.5);
+    box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.5);
+    -webkit-transition: all 0.5s ease;
+    -moz-transition: all 0.5s ease;
+    -o-transition: all 0.5s ease;
+    -ms-transition: all 0.5s ease;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+.play_border:hover{
+    border-color: transparent;
+    -webkit-box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.2);
+    -moz-box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.2);
+    box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.2);
+}
+.play_border:active,.play_border:focus{
+    -webkit-box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.2);
+    -moz-box-shadow: 0px 0px 5.play_button:hoverpx 2px rgba(0, 0, 0, 0.2);
+    box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.2);
+}
+.play_button {
+  position:relative;
+  top: 30px;
+  left: 40%;
+  width: 0;
+  height: 0;
+  border-top: 20px solid transparent;
+  border-bottom: 20px solid transparent;
+  border-left: 30px solid rgba(0,0,0,0.8);
+} 
+.play_reverse_button {
+    position:relative;
+   top: 30px;
+  left: 30%;
+  width: 0;
+  height: 0;
+  border-top: 20px solid transparent;
+  border-bottom: 20px solid transparent;
+  border-left: 30px solid rgba(0,0,0,0.8);
+    -ms-transform: rotate(180deg); /* IE 9 */
+    -webkit-transform: rotate(180deg); /* Chrome, Safari, Opera */
+    transform: rotate(180deg);
+} 
+
+.hidden{
+  display:none;
+}
+
+#videoDiv{
+ border: 1px solid; 
+}
+
+#followupText1{
+  font-weight: bold;
+  font-size: x-large;
+  margin-top: 50px;
+  text-align: center;
+}
+#followupText2{
+  margin-top: 50px;
+  /* margin-left: 219px; */
+  text-align: center;
+}
+#followupText3{
+  margin-top: -20px;
+  margin-left: 350px;
+}
+
+#playNextFollowup{
+   margin-top: 20px;
+  margin-left: 365px; 
+}
+
+#playPrevFollowup{
+  margin-left: 220px;
+}
+
+#initialText{
+   font-weight: bold;
+  font-size: x-large;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 50px;
+  text-align: center;
+}
+
+#playNextInitial{
+   margin-top: 50px;
+  margin-left: 39%;
+}
+
+.typedvalue {  
+  position: relative;
+  top: -23px;
+}
+
+.eventtext .legend { display: none; }
+
+.noevents .legend { color: red; }
+
+.checkbox label{ font-weight: bold;}
+
+#noevent_text{ color: red; font-weight: bold;}
+
+.remove {  
+  position: relative;
+  top: -22px;
+  margin-left: 10px;
+  margin-top: 23px;
+}
+
+
+
+.videoCounter{
+  position: relative;
+  top: -390px;
+  left: 15px;
+  height: 20px;
+  width: 43px;
+  background: white;
+  text-align: center;
+}
+
+.videoplayed .legend{
+  display:none;  
+}
+input.videoplayed.validates-required.videoplayed.validates {
+  width: 0px;
+  height: 0px;
+  color: white;
+  border: none;
+  background: white;
+  background-color: white;
+  -webkit-box-shadow: inset 0 0px 0px white;
+  -moz-box-shadow: inset 0 0px 0px white;
+  box-shadow: inset 0 0px 0px white;
+}
+
+.add{
+  width: 200px;
+  height: 50px;
+  font-size: large;
+  line-height: 45px;
+  background: #00CC00;
+  background-image: linear-gradient(to bottom, #33D633, #00A300);
+  background-position: 0 0px !important; 
+}
+
+.plusIcon{
+  top: 5px;
+  position: relative;
+}
+
+.errorMessage {
+  max-width: 180px;
+}
+```
