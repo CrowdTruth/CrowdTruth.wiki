@@ -28,6 +28,7 @@
     * [[Tweets Novelty Ranking]]
     * [[Event&Time Mentions Annotation in News]]
     * [[Events and Event Role Fillers Extraction in Text]]
+    * [[Phrase clustering]]
   * **Templates for Images**
     * [[Flower Identification]]
   * **Templates for Sounds**
