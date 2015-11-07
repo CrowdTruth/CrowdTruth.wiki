@@ -350,3 +350,337 @@ input.videoplayed.validates-required.videoplayed.validates {
   max-width: 180px;
 }
 ```
+```js
+require(['jquery-noconflict'], function(jQuery) {
+    
+  
+  //Ensure MooTools is where it must be
+  Window.implement('$', function(el, nc){
+    return document.id(el, nc, this.document);
+  });
+  var $ = window.jQuery;
+  var index = 0;
+  var newLine = false;
+  var otherChar = false;
+  var consecutiveEnter = 0;
+  var radio = [];
+  var videoFragmentLenght = 30;//seconds
+  var curVideoFragment = $("#videoFragment").attr('src');
+  var timeVideoStart = -1;
+  var eventcounter = 0; 
+  var video_url = $("#videoSource").attr('src').split('/watch?v=')[1];
+  var cur_video_time_left = videoFragmentLenght;
+  var focusVideoTime = -1;
+  var focusValue = '';
+  
+  $('input.eventlabel').attr("placeholder", "What are the keywords?");
+  $('input.noevents_textfield').attr("placeholder", "Why is there nothing happening?");
+  $('input.eventlabel').on( "blur", function(){
+    var id = parseInt($(this).closest('tr').attr('id').replace('event',''));
+    var videoTime = -1;
+    if( timeVideoStart > -1 ){
+      var videoFragmentDuration = Date.now()-timeVideoStart;
+      if( videoFragmentDuration  > videoFragmentLenght*1000 ){//milliseconds
+        videoFragmentDuration = videoFragmentLenght*1000;
+      }
+      videoTime = curVideoFragment*videoFragmentLenght*1000+videoFragmentDuration ; 
+      
+    } 
+    $('.ev'+ id +'a').val(videoTime);
+  });
+  //Set focus to next textfield on enter press for the EVENT
+  eventTypeTextFields = $('input.eventlabel');
+  for(var i = 0; i<eventTypeTextFields.length; i++){    
+    eventTypeTextFields[i].onkeydown=function(e){
+        var keyValue = e.which;
+        if (keyValue == "13") {
+          e.preventDefault();
+          $( "#add0" ).trigger( "click" );
+          //$($($(this).closest('tr')).children()[1]).find('input').focus();      
+        }
+      };
+  }
+  //Remove focus to textfield on enter press for the EVENT TYPE
+  eventTypeTextFields = $('.eventtype');
+  for(var i = 1; i<eventTypeTextFields.length; i+=2){
+      eventTypeTextFields[i].onkeydown=function(e){
+        var keyValue = e.which;
+        //On ENTER and TAB, go to next TYPE field
+        if (keyValue == "13" || keyValue == "9") {
+          e.preventDefault();
+          var nextRowId = '#event'+(parseInt($(this).closest('tr').attr('id').replace('event',''))+1);
+                      
+          $($(nextRowId).children()[1]).find('input').focus();
+          
+          this.blur();
+        }
+      };
+  }
+  
+  $('input.noevents_checkbox').change(function() {
+    if($(this).is(":checked")) {
+      if($('.noevents_textfield').hasClass('hidden')){//Hidenoevents textfield
+        $('.noevents_textfield').removeClass('hidden');
+      }            
+    }
+    else{
+      if(!$('.noevents_textfield').hasClass('hidden')){//Hidenoevents textfield
+        $('.noevents_textfield').addClass('hidden');
+      }   
+    }  
+  });
+  
+  
+  hiddenTimes = document.getElementsByClassName("times"); 
+  confirmed = document.getElementsByClassName("confirmed"); 
+  //confirmedevents = document.getElementsByClassName("confirmedevents validates-required confirmedevents validates");
+  
+  
+  $(".input.videoplayed.validates-required.videoplayed.validates.validation-passed").attr('readonly',true);
+  
+  
+    
+$('body').on('click', 'input.radioopt', function() {
+//  alert(radio[0].checked);
+//  alert(radio.length);
+  var allString = confirmed[0].value;
+  var values = confirmed[0].value.split(' ### ');
+  //alert(confirmed[0].value.split(' ### '));
+  for (i = 0; i < values.length - 1; i ++) {
+    var newSplit = values[i].split('---');
+//    alert(newSplit[1]);
+    if (radio[i * 2].checked && newSplit[1] == "confirm") {
+    //   alert("1");
+      confirmed[0].value = allString.replace(values[i], newSplit[0] + "---confirm");
+    }
+    else if (radio[i * 2].checked && newSplit[1] == "delete") {
+    //  alert("2");
+       confirmed[0].value = allString.replace(values[i], newSplit[0] + "---confirm");
+    }
+    else if (radio[i * 2 + 1].checked && newSplit[1] == "confirm") {
+    //  alert("3");
+      confirmed[0].value = allString.replace(values[i], newSplit[0] + "---delete");
+    }
+    else if (radio[i * 2 + 1].checked && newSplit[1] == "delete") {
+    //    alert("4");
+      confirmed[0].value = allString.replace(values[i], newSplit[0] + "---delete");
+    }
+  }
+});
+  //hide table row and remove text
+  $('.remove').click(function() {
+    var id = $(this).attr('id');
+    id = id.replace('remove','');
+    if(!$('#event'+id).hasClass('hidden')){
+      $('#event'+id).addClass('hidden');
+    }
+  
+    var children = $('#event' + id).find('.eventtext');
+    $(children[1]).val('');
+    $(children[3]).val('');   
+    $('.ev' + id  + 'a').val("");
+    eventcounter--;
+    check_eventCounter();
+  });
+  
+  // Show next event row
+  $('#add0').click(function() {    
+        
+    var rows = $('#results tr');
+    for(var i = rows.length-1; i >= 0; i--){
+      var valid = false;
+      var row = rows[i];
+      var rowID = parseInt(row.id.replace('event',''))-1;
+      var usable_row = false;
+      //If first row reached 
+      if(i == 0){
+        //If it is unused
+        if( $(row).hasClass('hidden')){
+          valid = true;
+        }
+        else{
+          alert('Only 30 events can be annotated per video.');
+        }
+      }
+      else{   
+        //if row is unused and next row is used
+        if( $(row).hasClass('hidden') && !$(rows[i-1]).hasClass('hidden')){
+          valid = true;
+        }
+      }
+      if(valid){
+        $(row).removeClass('hidden');
+        $($(row).children()[0]).find('input').focus();
+        eventcounter++;
+        check_eventCounter();
+        break;
+      }
+    }
+  });
+  
+  //plays next fragment of the video
+  $(".playNext").click(function(){
+    hidePlayDivs();
+    var start = 10*curVideoFragment;
+    var end = start+videoFragmentLenght;
+    
+    // Set correct video settings
+    $("#videoFrame").attr('src', "https://www.youtube.com/embed/"+video_url+"?autoplay=1&disablekb=1&controls=0&iv_load_policy=3&rel=0&showinfo=0&start="+start+"&end="+end);
+    timeVideoStart = Date.now();
+  // Show add event button
+  if($('#add0').hasClass('hidden')){
+        $('#add0').removeClass('hidden');
+      }
+      
+    // Show buttons after "videoFragmentLenght" seconds      
+    setTimeout(function() {
+      showPlayDiv();
+      //Show noevents textfield
+    $('.videoplayed').val("done");
+    $('.feedback').removeClass('hidden');
+    }, videoFragmentLenght*1000+500);
+  //Show noevents after half the video seconds if still no events entered
+  setTimeout(function() {
+     if(eventcounter == 0 && $('.noevents')[0].hasClass('hidden')){
+        $('.noevents')[0].removeClass('hidden');
+      }
+    }, videoFragmentLenght*1000/2); 
+      //Update video duration counter 
+    videoCounterInterval = setInterval(function () {
+      cur_video_time_left--; 
+      var timetoshow = secondsToMinutes(cur_video_time_left);
+      $('.videoCounter').html(timetoshow )
+        }, 1000); 
+     // Stop interval
+    setTimeout(function() {
+      cur_video_time_left = videoFragmentLenght; 
+      window.clearInterval(videoCounterInterval )
+        },videoFragmentLenght*1000+500);     
+  });
+  
+  //replays previous fragment of the video
+  $(".playPrev").click(function(){
+    hidePlayDivs();     
+    var start = 10*curVideoFragment;
+    var end = start+videoFragmentLenght;  
+    
+    // Set correct video settings 
+    $("#videoFrame").attr('src', "https://www.youtube.com/embed/"+video_url+"?autoplay=1&disablekb=1&controls=0&iv_load_policy=3&rel=0&showinfo=0&start="+start+"&end="+end);
+    timeVideoStart = Date.now();
+    // Show buttons after "videoFragmentLenght" seconds
+    setTimeout(function() {
+      showPlayDiv();
+    }, videoFragmentLenght*1000+500)
+      
+    //Update video duration counter 
+    videoCounterInterval = setInterval(function () {
+      cur_video_time_left--;
+      var timetoshow = secondsToMinutes(cur_video_time_left);
+      $('.videoCounter').html(timetoshow )
+        }, 1000); 
+    //Stop interval
+    setTimeout(function() {
+      cur_video_time_left = videoFragmentLenght; 
+      window.clearInterval(videoCounterInterval )
+        },videoFragmentLenght*1000+500);
+  });
+  
+  function hidePlayDivs(){//hides play buttons and text, shows video
+    if(!$("#followupPlay").hasClass('hidden')){
+      $("#followupPlay").addClass('hidden');
+    }
+    if(!$("#initialPlay").hasClass('hidden')){
+      $("#initialPlay").addClass('hidden');
+    }     
+    if($("#videoFrame").hasClass('hidden')){
+      $("#videoFrame").removeClass('hidden')
+    } 
+  }
+  
+  function showPlayDiv(){//shows play buttons and text, hides video
+    if(!$("#videoFrame").hasClass('hidden')){
+      $("#videoFrame").addClass('hidden')
+    } 
+    if($("#followupPlay").hasClass('hidden')){
+      $("#followupPlay").removeClass('hidden');
+    }    
+  }
+  
+  function secondsToMinutes(seconds){
+    minutes = String(Math.floor(seconds/60));
+    seconds = String(seconds%60);
+    if(minutes.length == 1){
+      minutes = '0'+minutes;
+    }
+    if(seconds.length == 1){
+      seconds = '0'+seconds; 
+    }
+    return minutes+':'+seconds;
+  }
+  
+  function fillnewrow(event, videoTime){
+    var table = $('#results');
+    var rows = $('#results tr');
+    for(var i = rows.length-1; i >= 0; i--){
+      var rowtofill = false;
+      var rowEventText = $(rows[i]).find('.eventtext')[0].value;
+      if( i == 0 ){//reached first row and its unused
+        if( rowEventText.length == 0 ){//its unused
+          rowtofill = true;
+        }
+      }
+      else{        
+        var nextrowEventText = $(rows[i-1]).find('.eventtext')[0].value;
+        if(rowEventText.length == 0 && nextrowEventText.length > 0){//if row is unused and next row is used
+          rowtofill = true;
+        }
+      }
+      if(rowtofill){
+        row = rows[i];
+        if($(row).hasClass('hidden')){//show row if its hidden
+          $(row).removeClass('hidden');          
+        }
+        $(row).find('.eventtext')[0].value = event;//fill event text   
+        $('.ev'+ i +'label').val(event);
+        $('.ev'+ i +'a').val(videoTime);
+        if(eventcounter > 0){//if some events annotated
+          if(!$('.noevents')[0].hasClass('hidden')){//Hidenoevents textfield
+            $('.noevents')[0].addClass('hidden');
+           }
+          if($('.yesevents').hasClass('hidden')){//Show eventcounter textfield
+            $('.yesevents').removeClass('hidden');
+          }
+        }
+        break;
+      }
+    }
+    
+  }
+  function check_eventCounter(){
+    console.log('gothere eventcounter '+ eventcounter );
+    if(eventcounter > 0){//if no events annotated
+          if(!$('.noevents')[0].hasClass('hidden')){//Hidenoevents textfield
+            $('.noevents')[0].addClass('hidden');
+          }
+          if($('.yesevents').hasClass('hidden')){//Show eventcounter textfield
+            $('.yesevents').removeClass('hidden');
+          }
+          $('#add0').html("<i class='icon-plus icon-white plusIcon'></i> Add more keywords");
+        }
+    else if(eventcounter == 0){
+      //Show noevents textfield
+      if($('.noevents')[0].hasClass('hidden')){
+      $('.noevents')[0].removeClass('hidden');
+      }
+      //Hide eventcounter textfield
+      if(!$('.yesevents').hasClass('hidden')){
+        $('.yesevents').addClass('hidden');
+        $('.yesevents').val("")
+      }
+      $('#add0').html("<i class='icon-plus icon-white plusIcon'></i> Add keywords");
+    }
+  }
+  
+  
+});
+```
