@@ -50,11 +50,11 @@ This points the root of the webserver to the (to be created) CrowdTruth director
 3. Put Composer in the CrowdTruth directory:  
 `cd CrowdTruth`  
 `curl -sS https://getcomposer.org/installer | php -- --filename=composer`
-4. Install CrowdTruth using composer:  (This might tkae a while)
+4. Install CrowdTruth using composer:  (This might take a while)
 `php composer update`
 5. Set up the data base in CrowdTruth by editing the database configuration file:
 `vim app/config/database.dontrename.copy.php`  
-Find the line containing `'CrowdWatson' => array(`. This should be around line numver 86. Edit the values below this line to correspond to the settings you chose in step 3.2.
+Find the line containing `'CrowdWatson' => array(`. This should be around line number 86. Edit the values below this line to correspond to the settings you chose in step 3.2.
 6. Copy the file to a new file:  
 `cp app/config/database.dontrename.copy.php app/config/database.php`
 7. Change ownership of the files so the webserver can user them. First go to your root: `cd /var/www/CrowdTruth` and then apply ownership: `chown -R www-data:www-data .`
