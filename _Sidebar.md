@@ -2,8 +2,8 @@
 
 * **[[Home]]**
 * **Setting up**
-  * [[Installation]]
-  * [[Configuration]]
+  * [[Installation (Windows)]]
+  * [[Installation (Linux)]]
   * [[Getting Started]]
 * **Using CrowdTruth**
   * [[Media]]
