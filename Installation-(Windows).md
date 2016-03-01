@@ -45,11 +45,11 @@ libraries of CrowdTruth now for you.
 * (Optional): A useful tool for inspecting and exploring your MongoDB instance is [Robomongo](http://robomongo.org/). 
 * Start MongoDB
   * On Windows, open a command prompt and browse to `C:\Program Files\MongoDB\server\3.2\bin`. Create a directory for your database: `mkdir c:\data`. 
-  * For 32 bit MongoDB: 
+    * For 32 bit MongoDB: 
   Start the mongod service using that data directory with: `mongod.exe --storageEngine=mmapv1 --dbpath c:\data`. 
-  * For 64 bit MongoDB:
+    * For 64 bit MongoDB:
   Start the mongod service using that data directory with: `mongod.exe --dbpath c:\data`. 
-  If you close the window MongoDB will stop.
+  * If you close the window MongoDB will stop.
 
 ### Step 6. Install PHP MongoDB
 1. Download the [MongoDB PHP extension](http://php.net/manual/en/mongo.installation.php)
