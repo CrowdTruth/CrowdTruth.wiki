@@ -31,6 +31,7 @@
     * [[Phrase clustering]]
   * **Templates for Images**
     * [[Flower Identification]]
+    * [[Cell Identification]]
   * **Templates for Sounds**
     * [[Sound Interpretation]]
   * **Templates for Video's**
