@@ -126,8 +126,33 @@ CSS:
 .instructions { color: #e32636; }
 ```
 
+# Randomize order
+When using multiple units in one task, it is a good practice to randomize the order of these units for each worker.
+```JS
+  // randomize unit order  
+  (function($) {
+    
+    $.fn.randomize = function(childElem) {
+      return this.each(function() {
+        var $this = $(this);
+        var elems = $this.children(childElem);
+        
+        elems.sort(function() { return (Math.round(Math.random())-0.5); });  
+        
+        $this.remove(childElem);  
+        
+        for(var i=0; i < elems.length; i++)
+          $this.children('div:first-child').after(elems[i]);      
+        
+      });    
+    }
+      })(jQuery);
+  
+  $("#job_units").randomize(".jsawesome");
+```
+
 # Give units a number
-When having multiple units in a task, the order the worker sees these units in a task is not guaranteed. Because of this, an order number should be added after creation of the elements. This can be achieved with the following Javascript code. It will improve the overview of the units in the task for the worker.
+When having multiple units in a task, the order the worker sees these units in a task is not guaranteed. Because of this, an order number should be added after creation of the elements. This can be achieved with the following Javascript code. It will improve the overview of the units in the task for the worker. It can be used also after randomizing the order of units.
 
 ```JS
 $('.element_name').each(function( index ) {
