@@ -1,7 +1,11 @@
 In this template the goal is to provide flower annotations in images.
 
-##Annotation setting
+## Annotation setting
 The workers are given an image that has a high chance of depicting cells. They are asked to identify all the cells that appear by surrounding each cell with a box, and to fill in the total number of flowers and some questions about the quality of the annotation and the quality of the image. 
+
+## Result Vector
+The answers as given by the crowd are stored in a vector which captures each annotation of an image as follows: 
+
 
 ## Code
 Template in API seeder: 
