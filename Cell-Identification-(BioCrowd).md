@@ -5,7 +5,7 @@ The workers are given an image that has a high chance of depicting cells. They a
 
 ## Result Vector
 The answers as given by the crowd are stored in a vector which captures each annotation of an image as follows: 
-
+[markingDescription, qualityDescription, Coordinates]
 
 ## Code
 Template in API seeder: 
