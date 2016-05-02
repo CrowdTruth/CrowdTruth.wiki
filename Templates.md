@@ -21,10 +21,13 @@ Currently, the following templates are provided in the platform:
   * [[Tweets Novelty Ranking]]
   * [[Event&Time Mentions Annotation in News]]
   * [[Events and Event Role Fillers Extraction in Text]]
+  * [[Phrase clustering]]
 * **Templates for Images**
   * [[Flower Identification]]
+  * [[Cell Identification (BioCrowd)]]
 * **Templates for Videos**
   * [[Event Extraction]]
+  * [[Event Extraction: Youtube]]
 
 Useful tips and tricks for creating templates can be found in our [[Code Snippets]].
 
