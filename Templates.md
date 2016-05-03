@@ -35,7 +35,7 @@ Useful tips and tricks for creating templates can be found in our [[Code Snippet
 
 
 ***
-* Task used in the Semantic Web Journal submission - Dumitrache, A., Inel, O., Timmermans, B., Ortiz, C., Sips, R.-J., Aroyo, L.: _Empirically-derived Methodology for Crowdsourcing Ground Truth_
+&#42; Task used in the Semantic Web Journal submission - Dumitrache, A., Inel, O., Timmermans, B., Ortiz, C., Sips, R.-J., Aroyo, L.: _Empirically-derived Methodology for Crowdsourcing Ground Truth_
 
 ***
 
