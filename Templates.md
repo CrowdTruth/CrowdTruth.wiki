@@ -22,6 +22,9 @@ Currently, the following templates are provided in the platform:
   * [[Event&Time Mentions Annotation in News]] *
   * [[Events and Event Role Fillers Extraction in Text]]
   * [[Phrase clustering]]
+* **Templates for Sounds**
+  * [[Flower Identification]]
+  * [[Cell Identification (BioCrowd)]]
 * **Templates for Images**
   * [[Flower Identification]]
   * [[Cell Identification (BioCrowd)]]
