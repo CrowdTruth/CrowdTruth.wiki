@@ -33,6 +33,10 @@ Currently, the following templates are provided in the platform:
 
 Useful tips and tricks for creating templates can be found in our [[Code Snippets]].
 
+
+***
+
+
 ## Current implementation
 
 ### CrowdFlower
