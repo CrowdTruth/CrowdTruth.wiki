@@ -9,7 +9,7 @@ Right now, we’re in the first stage. In this document, we’ll describe how to
 Currently, the following templates are provided in the platform:
 * **Templates for Texts**
   * [[Medical Factors]]
-  * [[Medical Relation Extraction]]
+  * [[Medical Relation Extraction]] *
   * [[Medical Relation Direction]]
   * [[Medical Relation Extraction and Direction]]
   * [[News Events]]
