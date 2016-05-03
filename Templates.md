@@ -13,13 +13,13 @@ Currently, the following templates are provided in the platform:
   * [[Medical Relation Direction]]
   * [[Medical Relation Extraction and Direction]]
   * [[News Events]]
-  * [[Question Answer Justification]]
-  * [[Passage Alignment]]
+  * [[Question Answer Justification]] *
+  * [[Passage Alignment]] *
   * [[Relevant News Snippets Identification]]
-  * [[Tweet Event Type Identification]]
+  * [[Tweet Event Type Identification]] *
   * [[Sentiment Analysis]]
   * [[Tweets Novelty Ranking]]
-  * [[Event&Time Mentions Annotation in News]]
+  * [[Event&Time Mentions Annotation in News]] *
   * [[Events and Event Role Fillers Extraction in Text]]
   * [[Phrase clustering]]
 * **Templates for Images**
