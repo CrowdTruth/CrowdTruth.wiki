@@ -23,8 +23,7 @@ Currently, the following templates are provided in the platform:
   * [[Events and Event Role Fillers Extraction in Text]]
   * [[Phrase clustering]]
 * **Templates for Sounds**
-  * [[Flower Identification]]
-  * [[Cell Identification (BioCrowd)]]
+  * [[Sound Interpretation]] *
 * **Templates for Images**
   * [[Flower Identification]]
   * [[Cell Identification (BioCrowd)]]
