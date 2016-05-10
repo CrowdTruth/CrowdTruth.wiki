@@ -8,17 +8,12 @@ The answers as given by the crowd are stored in a vector which captures each ann
 
 
 markingDescription (Quality of the markings): 
-
 [allCells, tooManyCells, noCells, other]
 
-
 qualityDescription (Quality of the image): 
-
 [good, medium, poor, blankImage, noImage]
 
-
-Coordinates (Coordinates of the Tags the worker made): 
-
+Coordinates (Coordinates of the Tags the worker made): <BR/>
 [C1, C2, ..., Cn]
 
 ## Code
