@@ -7,6 +7,15 @@ The workers are given an image that has a high chance of depicting cells. They a
 The answers as given by the crowd are stored in a vector which captures each annotation of an image as follows: 
 [markingDescription, qualityDescription, Coordinates]
 
+markingDescription (Quality of the markings): 
+[allCells, tooManyCells, noCells, other]
+
+qualityDescription (Quality of the image): 
+[good, medium, poor, blankImage, noImage]
+
+Coordinates (Coordinates of the Tags the worker made): 
+[C1, C2, ..., Cn]
+
 ## Code
 Template in API seeder: 
 ```php
