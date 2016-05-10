@@ -9,7 +9,7 @@ The crowd answers are stored in a vector, which captures each matched pair and i
 ## Possible adaptations of this template
 Identical terms could be matched on forehand.
 
-## Screenshos
+## Screenshot
 <p align="center">
 <img src='https://github.com/CrowdTruth/CrowdTruth/blob/dev/public/images/templates/QA//passage-alignment.png' />
 </p>
