@@ -16,6 +16,11 @@ qualityDescription (Quality of the image): <BR/>
 Coordinates (Coordinates of the Tags the worker made): <BR/>
 [C1, C2, ..., Cn]
 
+## Screenshot
+<p align="center">
+<img src='https://github.com/CrowdTruth/BioCrowd/blob/master/public/img/templates/CellTaggingTemplateExample.png' />
+</p>
+
 ## Code
 Template in API seeder: 
 ```php
