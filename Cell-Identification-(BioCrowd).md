@@ -1,4 +1,4 @@
-In this template the goal is to provide flower annotations in images.
+In this template the goal is to provide cell annotations in images.
 
 ## Annotation setting
 The workers are given an image that has a high chance of depicting cells. They are asked to identify all the cells that appear by surrounding cells with boxes or by clicking cells forming dots on each cell, and to fill in the total number of cells and answer some questions about the quality of the annotation and the quality of the image. 
