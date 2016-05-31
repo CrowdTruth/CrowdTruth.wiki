@@ -25,72 +25,72 @@ Coordinates (Coordinates of the Tags the worker made): <BR/>
 Template in API seeder: 
 ```php
 $this->createTemplate([
-			"_id" => "template/drdetective/1",
-			"cml" => "{{url}}",
-			"format" => "text",
-			"css" => "",
-			"js" => "",
-			"version" => 0,
-			"type" => "Cell Tagging Template",
-			"game_type" => "CellEx",
-			"tag" => "Cell Seeker",
-			"instructions" => ""
-				.'<p>You are given 3 microscopic images of one or more human cells. You will be identifying the cells in the images. Don\'t worry, it\'s easier than you think. Take a look at these examples. <button id="openExamplesButton" class="openExamples" style="margin-top: 50px; margin-bottom:50px;">Show detailed instructions</button></p>'
-				.'',
-			"examples" => ""
-				.'<div style="background-color:#6495ed; padding: 0px 20px 10px 20px;">'
-				.'<div style="font-size: 20pt; color:#000;">Examples:</div>'
-				.'</p>'
-				.'<div style="background-color:#FFF; border:1px solid #000; padding:10px;">'
-				.'<div style="border:1px solid #000;"><font color="#DC18DA"><b>Purple dots</b></font> show correctly counted cells. <font color="#3C5825"><b>Count & annotate a cell only when at least half of it is visible. </b></font><br>
-						<font color="#DC18DA"><b>Mark</b></font> each cell as close to its center as possible. <br>
-						(When you cannot see the complete cell, mark where you <i>think</i> the center would be.)<br> 
-						<br>
-						<font color="#0906C5"><b>Example A</b></font>. You see <font color="#3C5825"><b>1 complete cell, 1 nearly complete cell</b></font>, and 1 small bit of a cell => <font color="#DC18DA"><b>2 purple dot</b></font> markings. <br>
-						<font color="#0906C5"><b>Example B</b></font>. You see <font color="#3C5825"><b>2 complete cells</b></font>, more then half of <font color="#3C5825"><b>1 cell</b></font>, and a little bit of 2 other cells => <font color="#DC18DA"><b>3 purple dot</b></font> markings. <br>
-						<br>
-						The <font color="#0906C5">dotted blue line</font> shows the imaginary outline of the cell beyond the border of the image.</div>'
-				.'<img width="100%" src="img/CellTagging_Green.png">'
-				.'</div>'
-				.'</div>'
-				.'',
-			"steps" => ""
-				.'<div style="font-size: 20pt; color:#000;">Cell identification steps</div>'
-				.'<p>Step 1: Click near the center of al visible cells or drag the mouse to draw a box around the cells. Keep a mental count while you are tagging. </p>'
-				.'<p>Step 2: Choose the option from the given list which best describes your cell markings. </p>'
-				.'<p>Step 3: Report the number of cells you have counted in the designated field. </p>'
-				.'<p>Step 4: Click the button which best describes the given image quality. </p>'
-				.'<br>'
-				.'Detailed explanation for Step 1: '
-				.'<div>'
-				.'<div class="col span_2_of_8"><img src="img/annotationMenu.png"></div>'
-				.'<div class="col span_6_of_8"><ul style="-webkit-margin-before: 0em;-webkit-margin-after: 0em;">'
-				.'<li>This menu is located to the left of (or above) your task images. </li>'
-				.'<li>The "Drawn" table keeps track of your markings. (mouse clicks or drags)</li>'
-				.'<li>To remove the last cell marking, click the <img src=img/removeLastButton.png> button.</li>'
-				.'This removes the markings in the reversed order in which they were made (last mark will be deleted first). '
-				.'<li>To undo a <i>specific</i> annotation click the <b>x</b> next to the faulty mark in the "Drawn" table which you want to remove. </li>'
-				.'<li>Once you are happy with the result, click the "Next question" button. </li>'
-				.'</ul></div>'
-				.'</div>'
-				.'',
-			"extraInfo" => [
-				"label" => "Mark each cell by clicking it or drawing a shape around it",
-				"label1" => "I have annotated all cells",
-				"label2" => "There were too many cells to annotate",
-				"label3" => "No cell visible",
-				"label4" => "Other",
-				"label5" => "Enter the total number of cells here:",
-				"step1" => "Click near the center of al visible cells or drag the mouse to draw a box around the cells. Keep a mental count while you are tagging. ",
-				"step2" => "Choose the option from the given list which best describes your cell markings. ",
-				"step3" => "Report the number of cells you have counted in the designated field. ",
-				"step4" => "Click the button which best describes the given image quality. "
-			],
-			"platform" => "DrDetectiveGamingPlatform",
-			"user_id" => "carlosm",
-			"level" => 1,
-			"score" => 10
-		] );
+	"_id" => "template/drdetective/1",
+	"cml" => "{{url}}",
+	"format" => "text",
+	"css" => "",
+	"js" => "",
+	"version" => 0,
+	"type" => "Cell Tagging Template",
+	"game_type" => "CellEx",
+	"tag" => "Cell Seeker",
+	"instructions" => ""
+		.'<p>You are given 3 microscopic images of one or more human cells. You will be identifying the cells in the images. Don\'t worry, it\'s easier than you think. Take a look at these examples. <button id="openExamplesButton" class="openExamples" style="margin-top: 50px; margin-bottom:50px;">Show detailed instructions</button></p>'
+		.'',
+	"examples" => ""
+		.'<div style="background-color:#6495ed; padding: 0px 20px 10px 20px;">'
+		.'<div style="font-size: 20pt; color:#000;">Examples:</div>'
+		.'</p>'
+		.'<div style="background-color:#FFF; border:1px solid #000; padding:10px;">'
+		.'<div style="border:1px solid #000;"><font color="#DC18DA"><b>Purple dots</b></font> show correctly counted cells. <font color="#3C5825"><b>Count & annotate a cell only when at least half of it is visible. </b></font><br>
+				<font color="#DC18DA"><b>Mark</b></font> each cell as close to its center as possible. <br>
+				(When you cannot see the complete cell, mark where you <i>think</i> the center would be.)<br> 
+				<br>
+				<font color="#0906C5"><b>Example A</b></font>. You see <font color="#3C5825"><b>1 complete cell, 1 nearly complete cell</b></font>, and 1 small bit of a cell => <font color="#DC18DA"><b>2 purple dot</b></font> markings. <br>
+				<font color="#0906C5"><b>Example B</b></font>. You see <font color="#3C5825"><b>2 complete cells</b></font>, more then half of <font color="#3C5825"><b>1 cell</b></font>, and a little bit of 2 other cells => <font color="#DC18DA"><b>3 purple dot</b></font> markings. <br>
+				<br>
+				The <font color="#0906C5">dotted blue line</font> shows the imaginary outline of the cell beyond the border of the image.</div>'
+		.'<img width="100%" src="img/CellTagging_Green.png">'
+		.'</div>'
+		.'</div>'
+		.'',
+	"steps" => ""
+		.'<div style="font-size: 20pt; color:#000;">Cell identification steps</div>'
+		.'<p>Step 1: Click near the center of al visible cells or drag the mouse to draw a box around the cells. Keep a mental count while you are tagging. </p>'
+		.'<p>Step 2: Choose the option from the given list which best describes your cell markings. </p>'
+		.'<p>Step 3: Report the number of cells you have counted in the designated field. </p>'
+		.'<p>Step 4: Click the button which best describes the given image quality. </p>'
+		.'<br>'
+		.'Detailed explanation for Step 1: '
+		.'<div>'
+		.'<div class="col span_2_of_8"><img src="img/annotationMenu.png"></div>'
+		.'<div class="col span_6_of_8"><ul style="-webkit-margin-before: 0em;-webkit-margin-after: 0em;">'
+		.'<li>This menu is located to the left of (or above) your task images. </li>'
+		.'<li>The "Drawn" table keeps track of your markings. (mouse clicks or drags)</li>'
+		.'<li>To remove the last cell marking, click the <img src=img/removeLastButton.png> button.</li>'
+		.'This removes the markings in the reversed order in which they were made (last mark will be deleted first). '
+		.'<li>To undo a <i>specific</i> annotation click the <b>x</b> next to the faulty mark in the "Drawn" table which you want to remove. </li>'
+		.'<li>Once you are happy with the result, click the "Next question" button. </li>'
+		.'</ul></div>'
+		.'</div>'
+		.'',
+	"extraInfo" => [
+		"label" => "Mark each cell by clicking it or drawing a shape around it",
+		"label1" => "I have annotated all cells",
+		"label2" => "There were too many cells to annotate",
+		"label3" => "No cell visible",
+		"label4" => "Other",
+		"label5" => "Enter the total number of cells here:",
+		"step1" => "Click near the center of al visible cells or drag the mouse to draw a box around the cells. Keep a mental count while you are tagging. ",
+		"step2" => "Choose the option from the given list which best describes your cell markings. ",
+		"step3" => "Report the number of cells you have counted in the designated field. ",
+		"step4" => "Click the button which best describes the given image quality. "
+	],
+	"platform" => "DrDetectiveGamingPlatform",
+	"user_id" => "carlosm",
+	"level" => 1,
+	"score" => 10
+] );
 ```
 View in BioCrowd /app/views folder:
 ```php
@@ -247,171 +247,171 @@ View in BioCrowd /app/views folder:
 	</script>
 	
 	<script>
-	//hides all the question divs, and shows the currently active one 
-	//hides the buttons for back to marking and back to previous question
-	//hides the completed game screen div
-	$(document).ready(function() {
-		$('.question').hide();
-		$('.question_active').show();
-		$('.goMarking').hide();
-		$('.goPreviousQuestion').css('visibility','hidden');
-		$('.goFinish').hide();
-		$('#completed_game_container').hide();
-		$('#completed_game_popup').hide();
-		$('.examplePopup').hide();
-
-		var consecutiveGame = "<?php echo Session::get('consecutiveGame');?>";
-		var flag = "<?php echo Session::get('flag');?>";
-		
-		if(consecutiveGame == "consecutiveGame"){
-			$('#dropdown_container').hide();
-			$('#completed_game_popup').show();
-		} else {
+		//hides all the question divs, and shows the currently active one 
+		//hides the buttons for back to marking and back to previous question
+		//hides the completed game screen div
+		$(document).ready(function() {
+			$('.question').hide();
+			$('.question_active').show();
+			$('.goMarking').hide();
+			$('.goPreviousQuestion').css('visibility','hidden');
+			$('.goFinish').hide();
+			$('#completed_game_container').hide();
 			$('#completed_game_popup').hide();
-			//Make a new judgement with flag incomplete to start the timer
-			otherExpandWasChanged = false;
-			commentWasChanged = false;
-			updateDB(null, null);
-		}
+			$('.examplePopup').hide();
 
-		$( window ).load(function() {
-			if(flag == "skipped"){		    	
-		    	$('#dropdown_container').slideDown(500);
-		    	$('.startgame').hide();
-				$('#ribbon').css({
-					"height" : "200px",
-				});
-				$('html, body').animate({
-	                scrollTop: $("#ribbon").height()+$("#banner").height()
-	            },2000);
-				if($window.width() > 508){
-					$('#logic_container').height($('#game_container').height());
-				}
-			}
-		});
-		
-		$(".markingDescription").change(function() {
-		    var input = $('.markingDescription:checked').attr('value');
-		    var attribute = 'markingDescription';
-		    updateDB(attribute, input);
-		});
-
-		$("#otherExpand").keyup(function() {
-			otherExpandWasChanged = true;
-		    var input = $(this).val();
-		    var attribute = 'otherExpand';
-		    updateDB(attribute, input);
-		});
-
-		$("#cell_number").keyup(function() {
-		    var input = $(this).val();
-		    var attribute = 'totalCells';
-		    updateDB(attribute, input);
-		});
-
-		$(".qualityDescription").change(function() {
-		    var input = $('.qualityDescription:checked').attr('value');
-		    var attribute = 'qualityDescription';
-		    updateDB(attribute, input);
-		});
-
-		$("#comment").keyup(function() {
-			commentWasChanged = true;
-		    var input = $(this).val();
-		    var attribute = 'comment';
-		    updateDB(attribute, input);
-		});
-		
-		//add function to open and close the examples popup
-		$('.openExamples').on({
-			'click' : function() {
-				if ($('.examplePopup').is(":visible")) {
-					$('.examplePopup').hide();
-					$('.openExamples').text('Show detailed instructions');
-					$('.openExamples').attr('id','openExamplesButton');
-				} else {
-					$('.examplePopup').show();
-					$('.openExamples').text('Hide detailed instructions');
-					$('.openExamples').attr('id','closeExamplesButton');
-				}
-			}
-		});
-
-		//add function to back to marking button to hide current question div and show first question div	
-		$('.goMarking').on({
-			'click' : function() {
-				$('.question_active').hide().removeClass(function() {
-					$('#question1').addClass('question_active').show();
-					$('.goMarking').hide();
-					$('.goPreviousQuestion').css('visibility','hidden');
-					if ($(this).is("#question5")) {
-						$('.goNextQuestion').css('visibility', 'visible');
-						$('.goFinish').hide();
-					}
-					return 'question_active';
-				})
-			}
-		});
-
-		//add function to next question button to hide current question div and show next question div
-		$('.goNextQuestion').on({
-			'click' : function() {
-				$('.question_active').hide().removeClass(function() {
-
-					if ($(this).is("#question4")) {
-						$(this).next().addClass('question_active').show();
-						$('.goNextQuestion').css('visibility', 'hidden');
-						$('.goFinish').show();
-						return 'question_active';
-					} else {
-						$(this).next().addClass('question_active').show();
-						$('.goMarking').show();
-						$('.goPreviousQuestion').css('visibility','visible');;
-						return 'question_active';
-					}
-				})
-			}
-		})
-
-		//add function to previous question button to hide current question div and show previous question div
-		$('.goPreviousQuestion').on({
-			'click' : function() {
-				$('.question_active').hide().removeClass(function() {
-					if ($(this).is("#question2")) {
-						$('#question1').addClass('question_active').show();
-						$('.goMarking').hide();
-						$('.goPreviousQuestion').css('visibility','hidden');
-						return 'question_active';
-					} else if ($(this).is("#question5")) {
-						$('#question4').addClass('question_active').show();
-						$('.goNextQuestion').css('visibility', 'visible');
-						$('.goFinish').hide();
-						return 'question_active';
-					} else {
-						if ($(this).prev().hasClass('question')) {
-							$(this).prev().addClass('question_active').show();
-							return 'question_active';
-						}
-					}
-				})
-			}
-		})
-		
-		//add function to remove the game recap and start the game again
-		$('.goPlayAgain').on({
-			'click' : function() {	
-				$('#question1').addClass('question_active').show();
-				$('#dropdown_container').show();
-				$('#completed_game_container').hide();
+			var consecutiveGame = "<?php echo Session::get('consecutiveGame');?>";
+			var flag = "<?php echo Session::get('flag');?>";
+			
+			if(consecutiveGame == "consecutiveGame"){
+				$('#dropdown_container').hide();
+				$('#completed_game_popup').show();
+			} else {
 				$('#completed_game_popup').hide();
 				//Make a new judgement with flag incomplete to start the timer
 				otherExpandWasChanged = false;
 				commentWasChanged = false;
 				updateDB(null, null);
 			}
-		});
-	})
-</script>
+
+			$( window ).load(function() {
+				if(flag == "skipped"){		    	
+					$('#dropdown_container').slideDown(500);
+					$('.startgame').hide();
+					$('#ribbon').css({
+						"height" : "200px",
+					});
+					$('html, body').animate({
+						scrollTop: $("#ribbon").height()+$("#banner").height()
+					},2000);
+					if($window.width() > 508){
+						$('#logic_container').height($('#game_container').height());
+					}
+				}
+			});
+			
+			$(".markingDescription").change(function() {
+				var input = $('.markingDescription:checked').attr('value');
+				var attribute = 'markingDescription';
+				updateDB(attribute, input);
+			});
+
+			$("#otherExpand").keyup(function() {
+				otherExpandWasChanged = true;
+				var input = $(this).val();
+				var attribute = 'otherExpand';
+				updateDB(attribute, input);
+			});
+
+			$("#cell_number").keyup(function() {
+				var input = $(this).val();
+				var attribute = 'totalCells';
+				updateDB(attribute, input);
+			});
+
+			$(".qualityDescription").change(function() {
+				var input = $('.qualityDescription:checked').attr('value');
+				var attribute = 'qualityDescription';
+				updateDB(attribute, input);
+			});
+
+			$("#comment").keyup(function() {
+				commentWasChanged = true;
+				var input = $(this).val();
+				var attribute = 'comment';
+				updateDB(attribute, input);
+			});
+			
+			//add function to open and close the examples popup
+			$('.openExamples').on({
+				'click' : function() {
+					if ($('.examplePopup').is(":visible")) {
+						$('.examplePopup').hide();
+						$('.openExamples').text('Show detailed instructions');
+						$('.openExamples').attr('id','openExamplesButton');
+					} else {
+						$('.examplePopup').show();
+						$('.openExamples').text('Hide detailed instructions');
+						$('.openExamples').attr('id','closeExamplesButton');
+					}
+				}
+			});
+
+			//add function to back to marking button to hide current question div and show first question div	
+			$('.goMarking').on({
+				'click' : function() {
+					$('.question_active').hide().removeClass(function() {
+						$('#question1').addClass('question_active').show();
+						$('.goMarking').hide();
+						$('.goPreviousQuestion').css('visibility','hidden');
+						if ($(this).is("#question5")) {
+							$('.goNextQuestion').css('visibility', 'visible');
+							$('.goFinish').hide();
+						}
+						return 'question_active';
+					})
+				}
+			});
+
+			//add function to next question button to hide current question div and show next question div
+			$('.goNextQuestion').on({
+				'click' : function() {
+					$('.question_active').hide().removeClass(function() {
+
+						if ($(this).is("#question4")) {
+							$(this).next().addClass('question_active').show();
+							$('.goNextQuestion').css('visibility', 'hidden');
+							$('.goFinish').show();
+							return 'question_active';
+						} else {
+							$(this).next().addClass('question_active').show();
+							$('.goMarking').show();
+							$('.goPreviousQuestion').css('visibility','visible');;
+							return 'question_active';
+						}
+					})
+				}
+			})
+
+			//add function to previous question button to hide current question div and show previous question div
+			$('.goPreviousQuestion').on({
+				'click' : function() {
+					$('.question_active').hide().removeClass(function() {
+						if ($(this).is("#question2")) {
+							$('#question1').addClass('question_active').show();
+							$('.goMarking').hide();
+							$('.goPreviousQuestion').css('visibility','hidden');
+							return 'question_active';
+						} else if ($(this).is("#question5")) {
+							$('#question4').addClass('question_active').show();
+							$('.goNextQuestion').css('visibility', 'visible');
+							$('.goFinish').hide();
+							return 'question_active';
+						} else {
+							if ($(this).prev().hasClass('question')) {
+								$(this).prev().addClass('question_active').show();
+								return 'question_active';
+							}
+						}
+					})
+				}
+			})
+			
+			//add function to remove the game recap and start the game again
+			$('.goPlayAgain').on({
+				'click' : function() {	
+					$('#question1').addClass('question_active').show();
+					$('#dropdown_container').show();
+					$('#completed_game_container').hide();
+					$('#completed_game_popup').hide();
+					//Make a new judgement with flag incomplete to start the timer
+					otherExpandWasChanged = false;
+					commentWasChanged = false;
+					updateDB(null, null);
+				}
+			});
+		})
+	</script>
 	
 	<script>
 		$(document).ready( function() {
@@ -497,9 +497,9 @@ View in BioCrowd /app/views folder:
 			
 			return calculatedAnswerArray;
 		}
-		</script>
+	</script>
 		
-		<script>
+	<script>
 		//hide current question div and show first required empty question form div
 		function putUnansweredQuestionOnTop() {
 			var totalAmountOfQuestions = 5;
