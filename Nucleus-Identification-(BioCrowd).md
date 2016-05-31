@@ -248,171 +248,171 @@ View in BioCrowd /app/views folder:
 	</script>
 	
 	<script>
-	//hides all the question divs, and shows the currently active one 
-	//hides the buttons for back to marking and back to previous question
-	//hides the completed game screen div
-	$(document).ready(function() {
-		$('.question').hide();
-		$('.question_active').show();
-		$('.goMarking').hide();
-		$('.goPreviousQuestion').css('visibility','hidden');
-		$('.goFinish').hide();
-		$('#completed_game_container').hide();
-		$('#completed_game_popup').hide();
-		$('.examplePopup').hide();
-
-		var consecutiveGame = "<?php echo Session::get('consecutiveGame');?>";
-		var flag = "<?php echo Session::get('flag');?>";
-		
-		if(consecutiveGame == "consecutiveGame"){
-			$('#dropdown_container').hide();
-			$('#completed_game_popup').show();
-		} else {
+		//hides all the question divs, and shows the currently active one 
+		//hides the buttons for back to marking and back to previous question
+		//hides the completed game screen div
+		$(document).ready(function() {
+			$('.question').hide();
+			$('.question_active').show();
+			$('.goMarking').hide();
+			$('.goPreviousQuestion').css('visibility','hidden');
+			$('.goFinish').hide();
+			$('#completed_game_container').hide();
 			$('#completed_game_popup').hide();
-			//Make a new judgement with flag incomplete to start the timer
-			otherExpandWasChanged = false;
-			commentWasChanged = false;
-			updateDB(null, null);
-		}
+			$('.examplePopup').hide();
 
-		$( window ).load(function() {
-			if(flag == "skipped"){		    	
-		    	$('#dropdown_container').slideDown(500);
-		    	$('.startgame').hide();
-				$('#ribbon').css({
-					"height" : "200px",
-				});
-				$('html, body').animate({
-	                scrollTop: $("#ribbon").height()+$("#banner").height()
-	            },2000);
-				if($window.width() > 508){
-					$('#logic_container').height($('#game_container').height());
-				}
-			}
-		});
-		
-		$(".markingDescription").change(function() {
-		    var input = $('.markingDescription:checked').attr('value');
-		    var attribute = 'markingDescription';
-		    updateDB(attribute, input);
-		});
-
-		$("#otherExpand").keyup(function() {
-			otherExpandWasChanged = true;
-		    var input = $(this).val();
-		    var attribute = 'otherExpand';
-		    updateDB(attribute, input);
-		});
-
-		$("#cell_number").keyup(function() {
-		    var input = $(this).val();
-		    var attribute = 'totalCells';
-		    updateDB(attribute, input);
-		});
-
-		$(".qualityDescription").change(function() {
-		    var input = $('.qualityDescription:checked').attr('value');
-		    var attribute = 'qualityDescription';
-		    updateDB(attribute, input);
-		});
-
-		$("#comment").keyup(function() {
-			commentWasChanged = true;
-		    var input = $(this).val();
-		    var attribute = 'comment';
-		    updateDB(attribute, input);
-		});
-		
-		//add function to open and close the examples popup
-		$('.openExamples').on({
-			'click' : function() {
-				if ($('.examplePopup').is(":visible")) {
-					$('.examplePopup').hide();
-					$('.openExamples').text('Show detailed instructions');
-					$('.openExamples').attr('id','openExamplesButton');
-				} else {
-					$('.examplePopup').show();
-					$('.openExamples').text('Hide detailed instructions');
-					$('.openExamples').attr('id','closeExamplesButton');
-				}
-			}
-		});
-
-		//add function to back to marking button to hide current question div and show first question div	
-		$('.goMarking').on({
-			'click' : function() {
-				$('.question_active').hide().removeClass(function() {
-					$('#question1').addClass('question_active').show();
-					$('.goMarking').hide();
-					$('.goPreviousQuestion').css('visibility','hidden');
-					if ($(this).is("#question5")) {
-						$('.goNextQuestion').css('visibility', 'visible');
-						$('.goFinish').hide();
-					}
-					return 'question_active';
-				})
-			}
-		});
-
-		//add function to next question button to hide current question div and show next question div
-		$('.goNextQuestion').on({
-			'click' : function() {
-				$('.question_active').hide().removeClass(function() {
-
-					if ($(this).is("#question4")) {
-						$(this).next().addClass('question_active').show();
-						$('.goNextQuestion').css('visibility', 'hidden');
-						$('.goFinish').show();
-						return 'question_active';
-					} else {
-						$(this).next().addClass('question_active').show();
-						$('.goMarking').show();
-						$('.goPreviousQuestion').css('visibility','visible');;
-						return 'question_active';
-					}
-				})
-			}
-		})
-
-		//add function to previous question button to hide current question div and show previous question div
-		$('.goPreviousQuestion').on({
-			'click' : function() {
-				$('.question_active').hide().removeClass(function() {
-					if ($(this).is("#question2")) {
-						$('#question1').addClass('question_active').show();
-						$('.goMarking').hide();
-						$('.goPreviousQuestion').css('visibility','hidden');
-						return 'question_active';
-					} else if ($(this).is("#question5")) {
-						$('#question4').addClass('question_active').show();
-						$('.goNextQuestion').css('visibility', 'visible');
-						$('.goFinish').hide();
-						return 'question_active';
-					} else {
-						if ($(this).prev().hasClass('question')) {
-							$(this).prev().addClass('question_active').show();
-							return 'question_active';
-						}
-					}
-				})
-			}
-		})
-		
-		//add function to remove the game recap and start the game again
-		$('.goPlayAgain').on({
-			'click' : function() {	
-				$('#question1').addClass('question_active').show();
-				$('#dropdown_container').show();
-				$('#completed_game_container').hide();
+			var consecutiveGame = "<?php echo Session::get('consecutiveGame');?>";
+			var flag = "<?php echo Session::get('flag');?>";
+			
+			if(consecutiveGame == "consecutiveGame"){
+				$('#dropdown_container').hide();
+				$('#completed_game_popup').show();
+			} else {
 				$('#completed_game_popup').hide();
 				//Make a new judgement with flag incomplete to start the timer
 				otherExpandWasChanged = false;
 				commentWasChanged = false;
 				updateDB(null, null);
 			}
-		});
-	})
-</script>
+
+			$( window ).load(function() {
+				if(flag == "skipped"){		    	
+					$('#dropdown_container').slideDown(500);
+					$('.startgame').hide();
+					$('#ribbon').css({
+						"height" : "200px",
+					});
+					$('html, body').animate({
+						scrollTop: $("#ribbon").height()+$("#banner").height()
+					},2000);
+					if($window.width() > 508){
+						$('#logic_container').height($('#game_container').height());
+					}
+				}
+			});
+			
+			$(".markingDescription").change(function() {
+				var input = $('.markingDescription:checked').attr('value');
+				var attribute = 'markingDescription';
+				updateDB(attribute, input);
+			});
+
+			$("#otherExpand").keyup(function() {
+				otherExpandWasChanged = true;
+				var input = $(this).val();
+				var attribute = 'otherExpand';
+				updateDB(attribute, input);
+			});
+
+			$("#cell_number").keyup(function() {
+				var input = $(this).val();
+				var attribute = 'totalCells';
+				updateDB(attribute, input);
+			});
+
+			$(".qualityDescription").change(function() {
+				var input = $('.qualityDescription:checked').attr('value');
+				var attribute = 'qualityDescription';
+				updateDB(attribute, input);
+			});
+
+			$("#comment").keyup(function() {
+				commentWasChanged = true;
+				var input = $(this).val();
+				var attribute = 'comment';
+				updateDB(attribute, input);
+			});
+			
+			//add function to open and close the examples popup
+			$('.openExamples').on({
+				'click' : function() {
+					if ($('.examplePopup').is(":visible")) {
+						$('.examplePopup').hide();
+						$('.openExamples').text('Show detailed instructions');
+						$('.openExamples').attr('id','openExamplesButton');
+					} else {
+						$('.examplePopup').show();
+						$('.openExamples').text('Hide detailed instructions');
+						$('.openExamples').attr('id','closeExamplesButton');
+					}
+				}
+			});
+
+			//add function to back to marking button to hide current question div and show first question div	
+			$('.goMarking').on({
+				'click' : function() {
+					$('.question_active').hide().removeClass(function() {
+						$('#question1').addClass('question_active').show();
+						$('.goMarking').hide();
+						$('.goPreviousQuestion').css('visibility','hidden');
+						if ($(this).is("#question5")) {
+							$('.goNextQuestion').css('visibility', 'visible');
+							$('.goFinish').hide();
+						}
+						return 'question_active';
+					})
+				}
+			});
+
+			//add function to next question button to hide current question div and show next question div
+			$('.goNextQuestion').on({
+				'click' : function() {
+					$('.question_active').hide().removeClass(function() {
+
+						if ($(this).is("#question4")) {
+							$(this).next().addClass('question_active').show();
+							$('.goNextQuestion').css('visibility', 'hidden');
+							$('.goFinish').show();
+							return 'question_active';
+						} else {
+							$(this).next().addClass('question_active').show();
+							$('.goMarking').show();
+							$('.goPreviousQuestion').css('visibility','visible');;
+							return 'question_active';
+						}
+					})
+				}
+			})
+
+			//add function to previous question button to hide current question div and show previous question div
+			$('.goPreviousQuestion').on({
+				'click' : function() {
+					$('.question_active').hide().removeClass(function() {
+						if ($(this).is("#question2")) {
+							$('#question1').addClass('question_active').show();
+							$('.goMarking').hide();
+							$('.goPreviousQuestion').css('visibility','hidden');
+							return 'question_active';
+						} else if ($(this).is("#question5")) {
+							$('#question4').addClass('question_active').show();
+							$('.goNextQuestion').css('visibility', 'visible');
+							$('.goFinish').hide();
+							return 'question_active';
+						} else {
+							if ($(this).prev().hasClass('question')) {
+								$(this).prev().addClass('question_active').show();
+								return 'question_active';
+							}
+						}
+					})
+				}
+			})
+			
+			//add function to remove the game recap and start the game again
+			$('.goPlayAgain').on({
+				'click' : function() {	
+					$('#question1').addClass('question_active').show();
+					$('#dropdown_container').show();
+					$('#completed_game_container').hide();
+					$('#completed_game_popup').hide();
+					//Make a new judgement with flag incomplete to start the timer
+					otherExpandWasChanged = false;
+					commentWasChanged = false;
+					updateDB(null, null);
+				}
+			});
+		})
+	</script>
 	
 	<script>
 		$(document).ready( function() {
@@ -498,9 +498,9 @@ View in BioCrowd /app/views folder:
 			
 			return calculatedAnswerArray;
 		}
-		</script>
+	</script>
 		
-		<script>
+	<script>
 		//hide current question div and show first required empty question form div
 		function putUnansweredQuestionOnTop() {
 			var totalAmountOfQuestions = 5;
