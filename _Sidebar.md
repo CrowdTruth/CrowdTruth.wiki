@@ -33,6 +33,7 @@
     * [[Flower Identification]]
     * [[Cell Identification (BioCrowd)]]
     * [[Nucleus Identification (BioCrowd)]]
+    * [[Colony Tagging (BioCrowd)]]
     * [[Vesicle Locating (BioCrowd)]]
   * **Templates for Sounds**
     * [[Sound Interpretation]]
