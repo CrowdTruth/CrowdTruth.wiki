@@ -14,8 +14,7 @@ Next, by summing up the worker vectors for a particular text and word phrase we 
 
 ## Screenshot
 <p align="center">
-<img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/RelevantTextSnippets/relevantTextSnippets1.png' />
-<img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/RelevantTextSnippets/relevantTextSnippets2.png' />
+<img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/WordPhraseRelevance/entity-relevance.png' />
 </p>
 
 ## Code
