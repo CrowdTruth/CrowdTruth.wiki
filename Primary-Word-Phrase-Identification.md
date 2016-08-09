@@ -14,8 +14,7 @@ Each alternative label that was chosen by a worker gets a value of 1 in the corr
 
 ## Screenshot
 <p align="center">
-<img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/RelevantTextSnippets/relevantTextSnippets1.png' />
-<img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/RelevantTextSnippets/relevantTextSnippets2.png' />
+<img src='https://github.com/CrowdTruth/CrowdTruth/blob/master/public/images/templates/WordPhrasePrimaryLabel/entity-primary-span.png' />
 </p>
 
 ## Code
