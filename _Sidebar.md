@@ -29,6 +29,8 @@
     * [[Event&Time Mentions Annotation in News]]
     * [[Events and Event Role Fillers Extraction in Text]]
     * [[Phrase clustering]]
+    * [[Relevant Word Phrases in Text]]
+    * [[Primary Word Phrase Identification]] 
   * **Templates for Images**
     * [[Flower Identification]]
     * [[Cell Identification (BioCrowd)]]
