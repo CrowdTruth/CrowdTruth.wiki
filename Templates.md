@@ -23,7 +23,7 @@ Currently, the following templates are provided in the platform:
   * [[Events and Event Role Fillers Extraction in Text]]
   * [[Phrase clustering]]
   * [[Relevant Word Phrases in Text]]
-  * [[Primary Word Phrases Identification]]
+  * [[Primary Word Phrase Identification]]
 * **Templates for Sounds**
   * [[Sound Interpretation]] *
 * **Templates for Images**
