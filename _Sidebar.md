@@ -39,9 +39,12 @@
     * [[Vesicle Locating (BioCrowd)]]
   * **Templates for Sounds**
     * [[Sound Interpretation]]
-  * **Templates for Video's**
+  * **Templates for Videos**
     * [[Event Extraction]]
     * [[Event Extraction: Youtube]]
+  * **Templates for Relevance Assessment**
+    * [[3-point Scale Relevance Assessment w/o Highlighting]
+    * [[3-point Scale Relevance Assessment w Highlighting]]
 * **Extending CrowdTruth**
   * [[Datamodel]]
   * [[Online Sources]]
